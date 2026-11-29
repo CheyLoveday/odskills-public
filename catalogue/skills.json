@@ -206,6 +206,37 @@
       ]
     },
     {
+      "description": "Discover and verify existing Lean and Mathlib definitions, instances, theorems and mathematical abstractions against a pinned project before choosing a formal representation, creating infrastructure or repairing a proof. Use for exact obligation-to-library discovery, reuse gates, and import or version mismatches; not routine tactic completion with known suppliers or an independent proof audit alone.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Pinned tactic probes passed. Fresh-agent routing and paired reuse trials remain pending.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Find existing Mathlib quaternion norm and basis infrastructure before implementing integral rotations.",
+        "Determine whether a pinned Lean project can use a theorem or needs an exact adapter."
+      ],
+      "name": "discover-mathlib",
+      "path": "skills/mathematics/discover-mathlib/SKILL.md",
+      "related": [
+        "write-lean-proofs",
+        "audit-lean-correspondence",
+        "lamport-plus",
+        "derive-structural-invariants",
+        "profile-lean-kernel"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "lean",
+        "mathlib",
+        "theorem-discovery",
+        "formalization",
+        "proof-reuse"
+      ]
+    },
+    {
       "description": "Design or refactor Python and scientific software into a functional core and imperative shell (FCIS) when domain logic is tangled with I/O or hidden state. Use for software boundary design; exclude conceptual explanations, tests of already-pure functions, and operations runbooks.",
       "domain": "development",
       "evaluation": null,
