@@ -152,6 +152,38 @@
       "sha256": "c3e7c336d76e1a1f47f84b828bd187383971baff5f54ef8274e06dbf37cfbf87",
       "source": "skills/mathematics/discover-cross-project-connections/references/handoff-and-comparison.md"
     },
+    "skills/discover-mathlib/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-mathlib/LICENSE"
+    },
+    "skills/discover-mathlib/SKILL.md": {
+      "sha256": "bef902015c09f40e45912c6a1301204bbabdaa9663c2f83103c4bb76dab2cf4c",
+      "source": "skills/mathematics/discover-mathlib/SKILL.md"
+    },
+    "skills/discover-mathlib/TESTING.md": {
+      "sha256": "123d0ae599181fddbe98ab2796c827e6fd4ba7f353deeba577a3bc3683d39701",
+      "source": "skills/mathematics/discover-mathlib/TESTING.md"
+    },
+    "skills/discover-mathlib/assets/discovery-ledger.md": {
+      "sha256": "656d3778429fdc3be716625cd2663a5eefcc23df56587fd07cb2a043113f3dd4",
+      "source": "skills/mathematics/discover-mathlib/assets/discovery-ledger.md"
+    },
+    "skills/discover-mathlib/examples/quaternion.md": {
+      "sha256": "e5ffd8277107672382b1dea96a30e5572641eb56d66b6408debbc401920b1e5b",
+      "source": "skills/mathematics/discover-mathlib/examples/quaternion.md"
+    },
+    "skills/discover-mathlib/examples/search-tactics.lean": {
+      "sha256": "9bb928e95d84a7400b02b28a9b4288c9d040e7975271b88d0e4e9f4321c6d2a3",
+      "source": "skills/mathematics/discover-mathlib/examples/search-tactics.lean"
+    },
+    "skills/discover-mathlib/metadata.yaml": {
+      "sha256": "d8d7c9d2b0db2ca62bd4aa2b665f8e64e95c292736f195f053c1a6b94f6b20dc",
+      "source": "skills/mathematics/discover-mathlib/metadata.yaml"
+    },
+    "skills/discover-mathlib/references/search-and-probe.md": {
+      "sha256": "2b5a8938ebf7498fb030b92561edb500e3b99028c191e5693a53a4301e20c506",
+      "source": "skills/mathematics/discover-mathlib/references/search-and-probe.md"
+    },
     "skills/functional-core-design/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/development/functional-core-design/LICENSE"
@@ -461,10 +493,10 @@
       "source": "skills/mathematics/write-lean-proofs/references/proof-form-choices.md"
     }
   },
-  "canonical_package_count": 21,
+  "canonical_package_count": 22,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "fb363b8110060743129d94cdc92dc9afddd4a44aa9e02ff634b28a5807ad6a7b",
+  "input_sha256": "c3681b0472f8cb561a385237f00376c5ba1dcd7e51111fe2225250512a91595d",
   "schema_version": 1,
-  "version": "0.1.0-experimental.hfb363b811006"
+  "version": "0.1.0-experimental.hc3681b0472f8"
 }

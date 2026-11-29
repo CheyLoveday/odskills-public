@@ -160,6 +160,15 @@ other guidance and source access matched. Compare the qualified
 transfers, rejected matches, and remaining obligations.
 [Paired-run guide](../skills/mathematics/discover-cross-project-connections/references/handoff-and-comparison.md)
 
+## Mathlib discovery
+
+For [standalone installation](#install-one-skill), select
+`skills/mathematics/discover-mathlib` at a reviewed revision that includes it.
+Invoke `$discover-mathlib` for the standalone copy or
+`$odskills:discover-mathlib` for the [plugin](#install-the-codex-plugin).
+The [testing record](../skills/mathematics/discover-mathlib/TESTING.md) gives
+a probe and the exact Lean and Mathlib pins used to check it.
+
 ## First application
 
 Ask `audit-computational-evidence` to check a claimed exclusion for all

@@ -726,5 +726,47 @@
     "target_skill": "discover-cross-project-connections",
     "should_activate": false,
     "reason": "Markdown navigation belongs to link management"
+  },
+  {
+    "id": "mathlib-discovery-quaternion",
+    "prompt": "Before defining an integral Hamilton quaternion library in Lean, find what exists in my pinned Mathlib and identify the remaining norm-p construction.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Nontrivial representation and supplier discovery before implementation"
+  },
+  {
+    "id": "mathlib-discovery-stalled",
+    "prompt": "My Lean proof is stalled because I cannot find a theorem about a multiplicative norm; search the pinned library for an existing abstraction and exact adapters.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Unknown formal supplier and possible representation change"
+  },
+  {
+    "id": "mathlib-discovery-version",
+    "prompt": "A theorem suggested by an online search is not recognised by my pinned Lean checker; determine whether it is available and permitted here.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Version and policy validation"
+  },
+  {
+    "id": "mathlib-discovery-known",
+    "prompt": "Use this already verified declaration with these exact imports and unchanged checker policy to close this routine Lean goal.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Known, current supplier; ordinary proof writing"
+  },
+  {
+    "id": "mathlib-discovery-audit",
+    "prompt": "Audit the mathematical statement of an already compiled Lean theorem against the paper, without looking for a new supplier or changing its proof.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Independent semantic correspondence audit alone"
+  },
+  {
+    "id": "mathlib-discovery-portfolio",
+    "prompt": "Find new research connections across independent projects when no receiving theorem has been identified.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Cross-project mathematical discovery, not a fixed library obligation"
   }
 ]
