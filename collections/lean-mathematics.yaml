@@ -1,5 +1,6 @@
 name: lean-mathematics
 skills:
+  - run-bounded-math-round
   - derive-structural-invariants
   - write-lean-proofs
   - profile-lean-kernel

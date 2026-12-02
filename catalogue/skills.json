@@ -465,6 +465,36 @@
       ]
     },
     {
+      "description": "Prepare, carry out, or resume one bounded mathematical research attack on an open claim. Fill the project's round template, choose skills and runbooks for the current proof gap, and revise the choice when evidence changes. Use a direct calculation, a specified counterexample check, or a standalone proof audit on its own.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "A staged counting trial and a standalone brief were exercised. Broader transfer and incremental value remain open.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Prepare a bounded attack on the first open step in this counting proof using the project's brief.",
+        "Resume the round after the certificate lost a boundary case and select a method for the remaining obligation."
+      ],
+      "name": "run-bounded-math-round",
+      "path": "skills/mathematics/run-bounded-math-round/SKILL.md",
+      "related": [
+        "lamport-plus",
+        "reframe-mathematical-bottleneck",
+        "derive-structural-invariants",
+        "attack-mathematical-claim",
+        "audit-computational-evidence"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "proof-strategy",
+        "research-round",
+        "bounded-attack"
+      ]
+    },
+    {
       "description": "Select proportionate unit, integration, CLI, installed-package and end-to-end verification for a concrete software change, distinguishing iteration checks from acceptance gates. Use when asked what to test or whether checks are sufficient; not for writing one already-specified test, mathematical proof verification or deployment.",
       "domain": "development",
       "evaluation": null,

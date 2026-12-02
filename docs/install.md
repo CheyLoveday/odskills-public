@@ -132,6 +132,16 @@ reviewed package outside discovery paths, then follow the
 [standalone replacement](#install-one-skill) or [plugin rollback](#replace-or-roll-back-the-plugin)
 procedure for the relevant route.
 
+## Bounded mathematical research rounds
+
+Install the complete `skills/mathematics/run-bounded-math-round` folder as a
+[standalone skill](#install-one-skill) or use `$odskills:run-bounded-math-round`
+in the [Codex plugin](#install-the-codex-plugin). Both routes include the
+[fillable round note](../skills/mathematics/run-bounded-math-round/assets/round-brief.md).
+For example, ask “Prepare one bounded attack on the first open lemma in this
+project. Use our round template and select the appropriate skills and runbooks.”
+To resume, supply the previous brief and the new evidence.
+
 ## Mathematical reframing
 
 The standalone `reframe-mathematical-bottleneck` skill is available in
