@@ -428,6 +428,26 @@
       "sha256": "e31ef2e51dc6e0b0c8464c5c41609efaf3aed3d4f58260400bb089ad5144f309",
       "source": "skills/development/review-code-change/metadata.yaml"
     },
+    "skills/run-bounded-math-round/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/run-bounded-math-round/LICENSE"
+    },
+    "skills/run-bounded-math-round/SKILL.md": {
+      "sha256": "e6ef9c6a417f4d65e76aecaa2885846da3a89a51d0b888743b5f6048c1956d43",
+      "source": "skills/mathematics/run-bounded-math-round/SKILL.md"
+    },
+    "skills/run-bounded-math-round/TESTING.md": {
+      "sha256": "8ff2f5bf5bfd8b4e4368a511abb55e6ed05a8ed7d720459de475f322fc3c8673",
+      "source": "skills/mathematics/run-bounded-math-round/TESTING.md"
+    },
+    "skills/run-bounded-math-round/assets/round-brief.md": {
+      "sha256": "81fb587cdaac52f5b64ae292bdc2bb163ed9cd9a8befbf93e59e0cab498d5874",
+      "source": "skills/mathematics/run-bounded-math-round/assets/round-brief.md"
+    },
+    "skills/run-bounded-math-round/metadata.yaml": {
+      "sha256": "364feffeba5da72d467f65fa32c97cbda13cbcd34531883ed2486d1ea5045fb0",
+      "source": "skills/mathematics/run-bounded-math-round/metadata.yaml"
+    },
     "skills/select-code-tests/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/development/select-code-tests/LICENSE"
@@ -493,10 +513,10 @@
       "source": "skills/mathematics/write-lean-proofs/references/proof-form-choices.md"
     }
   },
-  "canonical_package_count": 22,
+  "canonical_package_count": 23,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "c3681b0472f8cb561a385237f00376c5ba1dcd7e51111fe2225250512a91595d",
+  "input_sha256": "0583c640a97e6b36c525af850ee4dfbf64d9c07ad332e6427ed08e77b10ca1e7",
   "schema_version": 1,
-  "version": "0.1.0-experimental.hc3681b0472f8"
+  "version": "0.1.0-experimental.h0583c640a97e"
 }

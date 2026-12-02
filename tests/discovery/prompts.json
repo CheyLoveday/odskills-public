@@ -768,5 +768,40 @@
     "target_skill": "discover-mathlib",
     "should_activate": false,
     "reason": "Cross-project mathematical discovery, not a fixed library obligation"
+  },
+  {
+    "id": "bounded-math-round-prepare",
+    "prompt": "Prepare one bounded attack on our first open lemma. Find our round template and choose a suitable runbook and adverse control.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": true,
+    "reason": "The user wants a filled research brief and a choice of method"
+  },
+  {
+    "id": "bounded-math-round-resume",
+    "prompt": "Resume the counting round. A new receipt excludes only interior fibres. Decide what to attack next and carry out one paper check.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": true,
+    "reason": "New evidence changes the outstanding mathematical obligation"
+  },
+  {
+    "id": "bounded-math-round-direct",
+    "prompt": "Given an injection from a finite set into three points, what is its cardinality upper bound?",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "Direct consequence of a supplied hypothesis"
+  },
+  {
+    "id": "bounded-math-round-specified-check",
+    "prompt": "Check by substitution whether x = -1 refutes this exact implication on the integers.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "A fully specified witness check can use the falsification specialist directly"
+  },
+  {
+    "id": "bounded-math-round-audit",
+    "prompt": "Independently audit the completeness of this fixed finite certificate and give a verdict on its claimed domain.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "A standalone evidence audit already has a specific method and deliverable"
   }
 ]

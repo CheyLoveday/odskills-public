@@ -11,7 +11,7 @@ revision, results and replay guidance.
 | Area | Examples |
 | --- | --- |
 | Development | Plan work, debug, review changes, verify releases and diagnose bottlenecks. |
-| Mathematics and Lean | Find invariants, attack claims, audit evidence, write proofs and diagnose checker cost. |
+| Mathematics and Lean | [Plan or run a bounded mathematical attack](skills/mathematics/run-bounded-math-round/SKILL.md), find invariants, audit evidence, write proofs and diagnose checker cost. |
 | Skill engineering | Author and test reusable skills. |
 
 ```mermaid
