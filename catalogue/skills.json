@@ -138,6 +138,34 @@
       ]
     },
     {
+      "description": "Build wheel and source distribution files from a reviewed Python project with isolated build dependencies and an exact artifact receipt. Use for artifact production or a scoped rebuild comparison. Route installed-use qualification to verify-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex built the wheel from the exact sdist and retained the failed first attempt.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Build a wheel and an sdist from this reviewed commit and report the exact files and backend versions.",
+        "Check whether two isolated builds of this fixed Python package produce the same archive bytes."
+      ],
+      "name": "build-python-distributions",
+      "path": "skills/development/build-python-distributions/SKILL.md",
+      "related": [
+        "define-python-package-contract",
+        "verify-python-distributions",
+        "debug-code-systematically"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "wheels",
+        "source-distributions",
+        "reproducibility"
+      ]
+    },
+    {
       "description": "Create or improve Chey's user-owned reusable skills from real tasks and observed failures, with concise instructions, runnable helpers where useful and explicit behavioral acceptance cases. Use for authoring a skill; use skill-tester for a read-only assessment of an existing skill.",
       "domain": "skill-engineering",
       "evaluation": null,
@@ -179,6 +207,33 @@
         "debugging",
         "diagnosis",
         "regression"
+      ]
+    },
+    {
+      "description": "Establish the packaging contract for a new or existing Python distribution, including metadata, backend, version, installed interfaces and support. Use before scaffolding or migrating packaging. Route an already-defined build to build-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex preserved the package identities and wrote the package contract and wave plan.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Turn this Python CLI repository into a package without changing the installed command or supported Python versions.",
+        "Review the declared version source and owner of packaging metadata before we scaffold the new library."
+      ],
+      "name": "define-python-package-contract",
+      "path": "skills/development/define-python-package-contract/SKILL.md",
+      "related": [
+        "plan-development-work",
+        "functional-core-design",
+        "build-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "project-metadata",
+        "packaging-migration"
       ]
     },
     {
@@ -567,6 +622,34 @@
       ]
     },
     {
+      "description": "Attempt an authorised Python distribution upload of an exact approved artifact set to a specified registry. Use for disposable staging or an approved release with the configured publisher. Use verify-python-index-release for read-only confirmation.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex staged both approved files in a filesystem simulation, with live publishing still untested.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Upload this exact approved wheel and sdist to the disposable TestPyPI project through its configured workflow.",
+        "Reconcile the state of this partial attempt before retrying the approved files."
+      ],
+      "name": "publish-python-distributions",
+      "path": "skills/development/publish-python-distributions/SKILL.md",
+      "related": [
+        "seal-python-release-candidate",
+        "verify-python-index-release",
+        "prepare-development-handover"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "pypi",
+        "trusted-publishing",
+        "release-staging"
+      ]
+    },
+    {
       "description": "Compare mathematical representations when a proof stalls on a weak quantitative bound, a singular chart, or an overstrong regularity requirement. Return a source-preserving choice with the net downstream bound and first remaining obligation. Use for a concrete proof bottleneck. Routine algebra, independent proof audit, and invariant discovery without a bound comparison have their own workflows.",
       "domain": "mathematics",
       "evaluation": {
@@ -651,6 +734,33 @@
       ]
     },
     {
+      "description": "Bind already verified Python distributions and their evidence into an immutable release candidate that can be independently checked at handoff. Use for exact-byte custody and reviewer replay. Build, publishing and registry readback have separate entry points.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex verified retained candidate bytes and rejected a missing sdist-install receipt.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Package these already tested wheel and sdist files so a reviewer can verify which bytes are authorised for staging.",
+        "Check whether this offline candidate still matches the approved identity and install receipts."
+      ],
+      "name": "seal-python-release-candidate",
+      "path": "skills/development/seal-python-release-candidate/SKILL.md",
+      "related": [
+        "verify-python-distributions",
+        "prepare-development-handover",
+        "publish-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "release-candidate",
+        "artifact-custody"
+      ]
+    },
+    {
       "description": "Select proportionate unit, integration, CLI, installed-package and end-to-end verification for a concrete software change, distinguishing iteration checks from acceptance gates. Use when asked what to test or whether checks are sufficient; not for writing one already-specified test, mathematical proof verification or deployment.",
       "domain": "development",
       "evaluation": null,
@@ -699,6 +809,60 @@
         "skill-evaluation",
         "static-validation",
         "behavior"
+      ]
+    },
+    {
+      "description": "Qualify existing Python wheel and source distribution files by archive and metadata inspection and separate clean-install checks of the shipped interfaces. Use on exact artifact paths. Registry readback uses verify-python-index-release.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex passed archive checks and separate out-of-tree installs from the exact wheel and sdist.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Verify these exact wheel and sdist files have the right metadata and working installed entry points.",
+        "Our tests pass from source but the installed wheel cannot load a data file. Check the actual distributions."
+      ],
+      "name": "verify-python-distributions",
+      "path": "skills/development/verify-python-distributions/SKILL.md",
+      "related": [
+        "build-python-distributions",
+        "select-code-tests",
+        "debug-code-systematically",
+        "seal-python-release-candidate"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "archive-audit",
+        "installed-package-testing"
+      ]
+    },
+    {
+      "description": "Verify an exact Python registry release by retrieving each expected distribution file and comparing raw bytes to an independently recorded inventory. Use for TestPyPI or PyPI readback and partial-upload diagnosis. Upload requests use publish-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex matched both served files and refused a missing sdist with the listing intact.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Confirm that TestPyPI serves both exact approved files for this version and give me per-file hashes.",
+        "Tell me which files this release actually served after a publish job timed out."
+      ],
+      "name": "verify-python-index-release",
+      "path": "skills/development/verify-python-index-release/SKILL.md",
+      "related": [
+        "seal-python-release-candidate",
+        "publish-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "registry-readback",
+        "artifact-verification"
       ]
     },
     {
