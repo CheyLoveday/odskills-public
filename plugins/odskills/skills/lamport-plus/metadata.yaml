@@ -1,7 +1,7 @@
 status: experimental
 evaluation:
   status: more-tests-needed
-  note: Model readers reconstructed a budget proof and transferred a quotient argument. Human comprehension remains unmeasured.
+  note: Model readers reconstructed formal and scratch arguments and transferred them to changed assumptions. Human comprehension remains unmeasured.
   evidence: TESTING.md
 tags:
   - mathematics

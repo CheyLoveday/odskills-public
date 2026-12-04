@@ -34,3 +34,21 @@ encoded signals from agreement observed in the lab. A further model reader
 reconstructed the witness and adapted the counterexample to new data. Human
 reader comprehension, harder formalizations and incremental benefit of the
 handoff on other projects remain open.
+
+## Making the common-return proof explicit
+
+A second fresh formalizer received a working Lean proof that two outward
+walks have equal weights when the same return walk closes each of them with
+total zero. It was asked to clarify the proof body and preserve the exported
+statements. In the [refactored Lean source](examples/RouteWeightsReadable.lean)
+the formalizer named the return walk, displayed the two zero-total identities
+and cancelled the common right summand using `Int.add_left_inj`. Its handoff
+identified both hypotheses and the exact claims still open for the measured
+device.
+
+Lean 4.35.0 checked both files. A byte comparison identified only the changed
+proof body, and the elaborated signatures of `join`, `equalWeight` and
+`edgeWeight` matched. The refactored declarations report `[propext]`.
+The previous `equalWeight` and `edgeWeight` also listed `Quot.sound`.
+The packaged refactor has SHA-256
+`bb0659de10fda5781c24df7e7e9da651166303b9641184dcadcec042c0008085`.

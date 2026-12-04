@@ -1,7 +1,7 @@
 status: experimental
 evaluation:
   status: more-tests-needed
-  note: A decoder formalization and its writer handoff were exercised on Lean 4.35.0. Broader transfer remains open.
+  note: Lean 4.35.0 checked a decoder handoff and a path-cancellation refactor. Broader transfer remains open.
   evidence: TESTING.md
 tags:
   - lean

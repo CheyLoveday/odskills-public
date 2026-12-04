@@ -263,7 +263,7 @@
       "domain": "mathematics",
       "evaluation": {
         "evidence": "TESTING.md",
-        "note": "Model readers reconstructed a budget proof and transferred a quotient argument. Human comprehension remains unmeasured.",
+        "note": "Model readers reconstructed formal and scratch arguments and transferred them to changed assumptions. Human comprehension remains unmeasured.",
         "status": "more-tests-needed"
       },
       "example_requests": [
@@ -555,7 +555,7 @@
       "domain": "mathematics",
       "evaluation": {
         "evidence": "TESTING.md",
-        "note": "A decoder formalization and its writer handoff were exercised on Lean 4.35.0. Broader transfer remains open.",
+        "note": "Lean 4.35.0 checked a decoder handoff and a path-cancellation refactor. Broader transfer remains open.",
         "status": "more-tests-needed"
       },
       "example_requests": [

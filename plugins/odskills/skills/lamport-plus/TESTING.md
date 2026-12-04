@@ -76,3 +76,34 @@ Mathematical correctness on the matched case tied across all three writing
 conditions. The model trials exercise reconstruction, transfer and a specific
 handoff. The effect on human understanding and an advantage over previous
 guidance on research-length proofs remain unmeasured.
+
+## Weighted walks and infinite windows
+
+On 4 December 2026, separate writers used the previous (`379334a`) and
+revised (`7a55311`) Lamport-Plus instructions to explain the same
+[weighted-walk notebook](cases/route-notebook.md) and
+[Lean source](cases/RouteWeights.lean). A blinded assessor accepted both
+handouts. Both used a common return walk to equate the totals of outward
+walks. Both found readings that satisfy all five confirmed arrows and
+explained why the full device still needs a universal statement about
+closed walks and a return from the destination. The revised handout reached
+the main idea sooner. The previous handout spelled out the induction that
+justifies adding the totals. The assessor recognized an alternative proof
+using the negative of the return total and rejected a draft that inferred
+universal zero from one observation.
+
+A fresh reader used only the revised handout and the
+[new return measurement](cases/route-reader.md). It supplied a complete
+seven-arrow graph preserving every measurement. In that graph an additional
+outward walk weighs six, and following the measured return of weight minus
+five gives a closed walk of weight one.
+
+A separate writer explained the [infinite-window notes](cases/window-notebook.md)
+from scratch. The proof took the supremum of the finite lower endpoints and
+showed that every finite upper endpoint bounds that whole set. It explained
+the roles of closedness and the bounded window. A new reader reconstructed
+that proof and answered the [rational-time question](cases/window-reader.md)
+using rational intervals around an irrational cut. It checked pairwise
+intersection and showed why each proposed rational time is excluded by some
+window. Both reader trials used model readers. These cases tested
+mathematical reconstruction and transfer from one handout at a time.
