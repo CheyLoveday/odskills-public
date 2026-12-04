@@ -259,12 +259,17 @@
       ]
     },
     {
-      "description": "Discover and refine mathematical lemmas, write structured proofs, or help a reader reconstruct a proof and transfer its method to a new problem. Use for a human-readable argument, proof blueprint, or research record. Use the corresponding specialist for Lean-only work, an independent audit alone, or routine copyediting.",
+      "description": "Turn scratch proofs and Lean declarations into mathematics a reader can reconstruct. Use also to discover and refine lemmas, write structured proofs and research records, or teach transfer to a new problem. For a Lean patch, an independent audit alone or routine copyediting, use the corresponding specialist.",
       "domain": "mathematics",
-      "evaluation": null,
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Model readers reconstructed formal and scratch arguments and transferred them to changed assumptions. Human comprehension remains unmeasured.",
+        "status": "more-tests-needed"
+      },
       "example_requests": [
         "Develop a reusable proof with a research record and exact evidence for its decisive lemma.",
-        "Show me how to reconstruct the quotient proof and apply its method to a new example."
+        "Show me how to reconstruct the quotient proof and apply its method to a new example.",
+        "Turn this scratch argument and Lean declaration into a proof for students who have never used Lean."
       ],
       "name": "lamport-plus",
       "path": "skills/mathematics/lamport-plus/SKILL.md",
@@ -548,7 +553,11 @@
     {
       "description": "Construct or repair a Lean theorem and its exact semantic bridge using composable lemmas, structural induction and explicit proof obligations. Use for actual Lean proof writing; not independent correspondence audit, open-ended mathematical discovery or performance profiling alone.",
       "domain": "mathematics",
-      "evaluation": null,
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Lean 4.35.0 checked a decoder handoff and a path-cancellation refactor. Broader transfer remains open.",
+        "status": "more-tests-needed"
+      },
       "example_requests": [
         "Write the universal Rule 110 inductive step and bridge to the specification.",
         "Construct a source-preserving Lean adapter from determinant coordinate lemmas."

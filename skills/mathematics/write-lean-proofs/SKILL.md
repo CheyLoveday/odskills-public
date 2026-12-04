@@ -31,6 +31,12 @@ Read the literal target, mathematical source, selected modules and imports, pinn
 
 A complete Lean patch and exact theorem statement, proof dependency graph, required imports, actually executed checks and remaining consumer-specific hypotheses.
 
+When the user also wants the mathematics for a reader, pass on the exact
+declaration, the decisive step and the hypotheses it consumes, together with
+any gap between the formal result and the intended application. Lamport-Plus
+can turn that handoff into a stand-alone proof. A prose-only request can start
+directly with Lamport-Plus.
+
 ## Verification
 
 Compare elaborated targets against the frozen claim, preserve original proof source, inspect `#print axioms` and independent replay where required. For representation changes, prove transport both ways when the consumer needs equivalence and check actual downstream use.

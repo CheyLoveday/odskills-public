@@ -217,8 +217,12 @@
       "source": "skills/mathematics/lamport-plus/LICENSE"
     },
     "skills/lamport-plus/SKILL.md": {
-      "sha256": "9da9956f24b6cc780076be767ec4074f36b59f9be9a17b4531c9f70c8b24dffe",
+      "sha256": "d9042d2b4d1fc664a97d063197b29422b5cfc42a2000ad1f7c7082b22747c916",
       "source": "skills/mathematics/lamport-plus/SKILL.md"
+    },
+    "skills/lamport-plus/TESTING.md": {
+      "sha256": "7af7d9cf1328a23e6e3c4ed1e3d08400ac769acf8bec157303178f6e99e93f4b",
+      "source": "skills/mathematics/lamport-plus/TESTING.md"
     },
     "skills/lamport-plus/assets/claim-ledger.csv": {
       "sha256": "d0c8322255a5e64b78dd966f972f417576b1eaf5e14757d163c944fb647e16a4",
@@ -229,12 +233,48 @@
       "source": "skills/mathematics/lamport-plus/assets/lean-crosswalk.md"
     },
     "skills/lamport-plus/assets/proof-template.md": {
-      "sha256": "525c3983915460a62fa4af7c68f07583dad744e2c9a290ec20dc8d09ba165bb5",
+      "sha256": "64ad892f5d6c1637e82eabd842b5a5abf4561336749332c9606df167e7b90433",
       "source": "skills/mathematics/lamport-plus/assets/proof-template.md"
+    },
+    "skills/lamport-plus/assets/reader-check.md": {
+      "sha256": "6ca09ff7b89646f571716985f9a8445d2e0831aad72155cd05194e89596cc9fd",
+      "source": "skills/mathematics/lamport-plus/assets/reader-check.md"
     },
     "skills/lamport-plus/assets/research-record.md": {
       "sha256": "6cbb99bb122addf26ea9c3f0928ed7b3697bfe40107cc894f89fe79de044fb12",
       "source": "skills/mathematics/lamport-plus/assets/research-record.md"
+    },
+    "skills/lamport-plus/cases/RouteWeights.lean": {
+      "sha256": "bed930b31a6b9f4dfdd33ebb97855d208a776ddc8d9831377a922fcfcc4799f5",
+      "source": "skills/mathematics/lamport-plus/cases/RouteWeights.lean"
+    },
+    "skills/lamport-plus/cases/Walk.lean": {
+      "sha256": "ea73214ababf3ffa81260860fccd07064e3bc0d54295dce340aa7dc9f61a06f4",
+      "source": "skills/mathematics/lamport-plus/cases/Walk.lean"
+    },
+    "skills/lamport-plus/cases/dispenser.md": {
+      "sha256": "7615ece71f127b04225798a82a0a5c85ae5ddee66bd4c4ea55438bb3f54aea99",
+      "source": "skills/mathematics/lamport-plus/cases/dispenser.md"
+    },
+    "skills/lamport-plus/cases/route-notebook.md": {
+      "sha256": "6908a4c2c54b3915b09343c7a63c014f2b53d4915f3ba375cfc2e4ff13fe5ab9",
+      "source": "skills/mathematics/lamport-plus/cases/route-notebook.md"
+    },
+    "skills/lamport-plus/cases/route-reader.md": {
+      "sha256": "a77d6bff5b33b2cb64099e234b2db496902d47969c5d67c228971180e6194ac6",
+      "source": "skills/mathematics/lamport-plus/cases/route-reader.md"
+    },
+    "skills/lamport-plus/cases/window-notebook.md": {
+      "sha256": "2a6d7465713cddd8ea5429f1358b87896a6e39f8cc160aaefaa9fa4b4c5b7bb4",
+      "source": "skills/mathematics/lamport-plus/cases/window-notebook.md"
+    },
+    "skills/lamport-plus/cases/window-reader.md": {
+      "sha256": "fc0170c959ea1af02169ebad195d61c79724f0f500cf4a016b78589948cadf26",
+      "source": "skills/mathematics/lamport-plus/cases/window-reader.md"
+    },
+    "skills/lamport-plus/examples/TwoReversals.lean": {
+      "sha256": "9333235c341573b83ac7715365b55c50dfb7087397acd05b988c35f1580e00e0",
+      "source": "skills/mathematics/lamport-plus/examples/TwoReversals.lean"
     },
     "skills/lamport-plus/examples/elementary-proof.md": {
       "sha256": "518e03152112a361c3072dadb957b6647e0ffa7589c45bf90ec59eab3dd0a9bf",
@@ -244,12 +284,16 @@
       "sha256": "6a003718ca755e2f01be2cec628c190c0475871325266731c0d4694e47991750",
       "source": "skills/mathematics/lamport-plus/examples/residual-quotient.md"
     },
+    "skills/lamport-plus/examples/two-reversals.md": {
+      "sha256": "cbb1fc81d30e05af8505bde0ccdf509bd91a569fbe76eba5194db8055c53e88f",
+      "source": "skills/mathematics/lamport-plus/examples/two-reversals.md"
+    },
     "skills/lamport-plus/metadata.yaml": {
-      "sha256": "962f67e878435b83c91200deca296ba1071c6902da5392c2c297971862280649",
+      "sha256": "f2621084e6abb95d18d418a77c3e54232bece27ec4bad3912d1b36dcaebab3ac",
       "source": "skills/mathematics/lamport-plus/metadata.yaml"
     },
     "skills/lamport-plus/references/proof-and-learning.md": {
-      "sha256": "aa8e1ab51ac2c07debf5d8418919ecbdd38b94a9e1a2734ff646347b1f0d0aee",
+      "sha256": "3c07f8986a328dc0d57c31c10074562367780b941213533fa415bae0de44ec2c",
       "source": "skills/mathematics/lamport-plus/references/proof-and-learning.md"
     },
     "skills/lamport-plus/references/research-and-evidence.md": {
@@ -497,11 +541,23 @@
       "source": "skills/mathematics/write-lean-proofs/LICENSE"
     },
     "skills/write-lean-proofs/SKILL.md": {
-      "sha256": "30feb14f65f2ef5bb29df75939e16699d6d1fe2d8748c5a17e721f843b4c6a85",
+      "sha256": "5901fe1ba621558071047b4f13c3945d815a8002864d3e7d96a19d79efbb2ecb",
       "source": "skills/mathematics/write-lean-proofs/SKILL.md"
     },
+    "skills/write-lean-proofs/TESTING.md": {
+      "sha256": "3102c7a5991a8c0f38b49665db6a2d7e062e4acc587239fcf82712041c13da0f",
+      "source": "skills/mathematics/write-lean-proofs/TESTING.md"
+    },
+    "skills/write-lean-proofs/examples/Decoders.lean": {
+      "sha256": "87b05ff2cf5217e789c1d2ef62f74aa9f0beb55bd839e85c4c2d85a940eb756e",
+      "source": "skills/mathematics/write-lean-proofs/examples/Decoders.lean"
+    },
+    "skills/write-lean-proofs/examples/RouteWeightsReadable.lean": {
+      "sha256": "bb0659de10fda5781c24df7e7e9da651166303b9641184dcadcec042c0008085",
+      "source": "skills/mathematics/write-lean-proofs/examples/RouteWeightsReadable.lean"
+    },
     "skills/write-lean-proofs/metadata.yaml": {
-      "sha256": "e156c8ef02ac06c8285216824ad5831018de4b07e9a98c993ef042dd1ee49980",
+      "sha256": "1f687bbf4735432647b6669bb8252361fe19283d79166d3adb50b730c75ac729",
       "source": "skills/mathematics/write-lean-proofs/metadata.yaml"
     },
     "skills/write-lean-proofs/references/lamport-proof-style.md": {
@@ -516,7 +572,7 @@
   "canonical_package_count": 23,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "0583c640a97e6b36c525af850ee4dfbf64d9c07ad332e6427ed08e77b10ca1e7",
+  "input_sha256": "de97bc0a6292bb12d4e32c8cc13eaee0ed72775ce28d7cb8f188422024500913",
   "schema_version": 1,
-  "version": "0.1.0-experimental.h0583c640a97e"
+  "version": "0.1.0-experimental.hde97bc0a6292"
 }
