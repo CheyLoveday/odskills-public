@@ -38,6 +38,22 @@ groups six independent workflows. Choose the one that produces the evidence you 
 | Information needed to predict future legal operations | [Discover predictive states](skills/mathematics/discover-predictive-states/SKILL.md) |
 | Witness graphs, topology and weighted finite ensembles | [Analyse finite structures](skills/mathematics/analyse-finite-structures/SKILL.md) |
 
+## Python packaging and release assurance
+
+Each skill owns a separate packaging decision. The
+[fresh-chat check](docs/python-packaging-activation.md) and
+[earlier packaging pilot](docs/python-packaging-codex-pilot.md) show where the
+workflows were exercised.
+
+| Outcome | Skill |
+| --- | --- |
+| Define the installed interface, metadata and version source | [define-python-package-contract](skills/development/define-python-package-contract/SKILL.md) |
+| Build a wheel and sdist and record the exact outputs | [build-python-distributions](skills/development/build-python-distributions/SKILL.md) |
+| Verify archives and test the installed interfaces in clean environments | [verify-python-distributions](skills/development/verify-python-distributions/SKILL.md) |
+| Bind verified bytes and evidence to a reusable candidate | [seal-python-release-candidate](skills/development/seal-python-release-candidate/SKILL.md) |
+| Attempt an authorised upload of the approved files | [publish-python-distributions](skills/development/publish-python-distributions/SKILL.md) |
+| Confirm the files served by an index against the expected bytes | [verify-python-index-release](skills/development/verify-python-index-release/SKILL.md) |
+
 ## Released runbooks and templates
 
 Each resource below ships inside its skill package in [v0.1.0-alpha.6](https://github.com/CheyLoveday/odskills-public/releases/tag/v0.1.0-alpha.6).
