@@ -1,4 +1,8 @@
 status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Model readers reconstructed a budget proof and transferred a quotient argument. Human comprehension remains unmeasured.
+  evidence: TESTING.md
 tags:
   - mathematics
   - proof-writing
@@ -7,6 +11,7 @@ tags:
 examples:
   - Develop a reusable proof with a research record and exact evidence for its decisive lemma.
   - Show me how to reconstruct the quotient proof and apply its method to a new example.
+  - Turn this scratch argument and Lean declaration into a proof for students who have never used Lean.
 related:
   - attack-mathematical-claim
   - audit-mathematical-claim

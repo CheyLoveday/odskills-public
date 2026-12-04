@@ -1,6 +1,6 @@
 ---
 name: lamport-plus
-description: Discover and refine mathematical lemmas, write structured proofs, or help a reader reconstruct a proof and transfer its method to a new problem. Use for a human-readable argument, proof blueprint, or research record. Use the corresponding specialist for Lean-only work, an independent audit alone, or routine copyediting.
+description: Turn scratch proofs and Lean declarations into mathematics a reader can reconstruct. Use also to discover and refine lemmas, write structured proofs and research records, or teach transfer to a new problem. For a Lean patch, an independent audit alone or routine copyediting, use the corresponding specialist.
 ---
 
 # Lamport-Plus
@@ -16,6 +16,9 @@ description: Discover and refine mathematical lemmas, write structured proofs, o
 Use the requested mode. If unspecified, use learning for reconstruction, full
 research for substantial discovery or evidence-dependent work, and light for a
 routine proof. Combine full research and learning outputs when both are requested.
+For an explanation of existing notes or Lean code, start with the
+[source-to-prose guide](references/proof-and-learning.md#from-scratch-work-or-lean).
+Match the form to the intended reader. A short paper proof can stand on its own.
 
 ## Inputs
 
@@ -72,8 +75,9 @@ All guidance needed for the three modes is inside this package.
 Return the artifacts for the selected mode with the narrowest justified status.
 Use the [proof template](assets/proof-template.md) for a reusable blueprint.
 See the [integer parity proof](examples/elementary-proof.md) for a light
-worked proof or the [vector-space quotient](examples/residual-quotient.md)
-for a proof with a falsifier and transfer exercise.
+worked proof, the [vector-space quotient](examples/residual-quotient.md)
+for a falsifier and transfer exercise, or [two reversals](examples/two-reversals.md)
+for an explanation drawn from scratch work and Lean.
 
 ## Verification
 

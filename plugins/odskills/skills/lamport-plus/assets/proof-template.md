@@ -19,3 +19,6 @@ Governing idea: [the decisive reduction and why it helps]
 Replace a closure with `OPEN` where evidence is missing. Give the precise
 obligation, active assumptions and blocked proof paths. Keep exploratory
 records and any formal crosswalk next to the blueprint where applicable.
+
+To try the finished explanation with a reader, prepare a
+[reconstruction and transfer check](reader-check.md).

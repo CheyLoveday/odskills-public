@@ -672,6 +672,20 @@
     "reason": "Reader reconstruction and transfer"
   },
   {
+    "id": "lamport-plus-notebook-to-proof",
+    "prompt": "Our notebook jumps from a repeated remainder to a witness. Turn the scratch work into a proof my first-year class can reconstruct.",
+    "target_skill": "lamport-plus",
+    "should_activate": true,
+    "reason": "A reader needs the mathematical argument and its missing inference"
+  },
+  {
+    "id": "lamport-plus-lean-to-prose",
+    "prompt": "Here is a finished Lean declaration. Explain the argument in ordinary mathematics to someone who has never seen a tactic.",
+    "target_skill": "lamport-plus",
+    "should_activate": true,
+    "reason": "The requested output is a reader-facing proof from a formal source"
+  },
+  {
     "id": "lamport-plus-light",
     "prompt": "Give a structured proof that an integer with even square is even, with the odd-square witness explicit.",
     "target_skill": "lamport-plus",
