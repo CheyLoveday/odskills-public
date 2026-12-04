@@ -24,6 +24,20 @@ flowchart LR
     S --> T["Pinned project or handoff"]
 ```
 
+## Mathematical pattern discovery
+
+The [pattern discovery collection](collections/mathematical-pattern-discovery.yaml)
+groups six independent workflows. Choose the one that produces the evidence you need.
+
+| Find or explain | Skill |
+| --- | --- |
+| Factorisations, norms and square classes in exact expressions | [Discover algebraic identities](skills/mathematics/discover-algebraic-identities/SKILL.md) |
+| Local words, missing configurations and recurrence candidates | [Discover motifs and recurrences](skills/mathematics/discover-motifs-and-recurrences/SKILL.md) |
+| Conditions that cannot occur on one source | [Discover joint obstructions](skills/mathematics/discover-joint-obstructions/SKILL.md) |
+| Conditional frequencies, selection effects and dependence | [Analyse density and dependence](skills/mathematics/analyse-density-and-dependence/SKILL.md) |
+| Information needed to predict future legal operations | [Discover predictive states](skills/mathematics/discover-predictive-states/SKILL.md) |
+| Witness graphs, topology and weighted finite ensembles | [Analyse finite structures](skills/mathematics/analyse-finite-structures/SKILL.md) |
+
 ## Released runbooks and templates
 
 Each resource below ships inside its skill package in [v0.1.0-alpha.6](https://github.com/CheyLoveday/odskills-public/releases/tag/v0.1.0-alpha.6).

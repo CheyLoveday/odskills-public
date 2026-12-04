@@ -803,5 +803,89 @@
     "target_skill": "run-bounded-math-round",
     "should_activate": false,
     "reason": "A standalone evidence audit already has a specific method and deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-direct",
+    "prompt": "Find which values in this offset family reduce to square factors and state the exceptional primes.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-near-miss",
+    "prompt": "Check this already stated polynomial factorisation for a dropped denominator.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-recurrence-direct",
+    "prompt": "Hunt for missing length-four blocks and a short recurrence across these ordered trajectories.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-recurrence-near-miss",
+    "prompt": "Audit my certificate that this supplied recurrence excludes a residue on every reachable phase.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-direct",
+    "prompt": "Find the smallest forbidden combinations of flags on the same source and exhibit a witness for each deletion.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-near-miss",
+    "prompt": "Calculate the separate marginal frequencies of these flags, with no joint claim.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-density-direct",
+    "prompt": "Explain why the pass rate changes after selecting survivors and compare on a common eligible denominator.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-density-near-miss",
+    "prompt": "Find inclusion-minimal combinations that are impossible on each fully enumerated source.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-direct",
+    "prompt": "Which fields can I drop without changing the next output after any legal sequence of operations?",
+    "target_skill": "discover-predictive-states",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-near-miss",
+    "prompt": "Replay the formal proof of this supplied, fully specified quotient without changing it.",
+    "target_skill": "discover-predictive-states",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-incidence-direct",
+    "prompt": "Recover the witness graph and its filled faces, and compare cycles with the weighted violation profile.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-incidence-near-miss",
+    "prompt": "Prove a limiting density for this arithmetic family; the finite graph has already been computed.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
   }
 ]
