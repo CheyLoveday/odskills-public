@@ -18,3 +18,13 @@ comment, in line with mathlib’s policy. The restricted case exercised the
 same boundary with an explicit request for a draft. See
 `tests/upstream-contributions/mathlib/README.md` in the source repository.
 Native discovery and independent live search remain unverified.
+
+## 5 December 2026
+
+The guided review ruled out the already landed Milne target. It scoped a
+separate non-Lean documentation task at its exact base and split its local
+and hosted checks.
+
+The recheck used read-only historical and synthetic records. The
+comparison did not establish improvement over an unguided evaluator.
+See the source repository's upstream contribution recheck.

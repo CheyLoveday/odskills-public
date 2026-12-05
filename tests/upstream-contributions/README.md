@@ -10,6 +10,9 @@ only the supplied files and received no acceptance criteria.
 The [mathlib replay](mathlib/README.md) separately exercises actual public
 contribution records and the revised venue and merge guidance.
 
+The [5 December recheck](current-recheck.md) covers the integrated packages,
+a matched unguided comparison, the Milne cases and separate held-out cases.
+
 ## Decisions observed
 
 | Case | Result |

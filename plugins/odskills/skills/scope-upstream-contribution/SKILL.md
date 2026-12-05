@@ -37,7 +37,14 @@ snapshot. A fork, mirror, old handoff or issue title is a lead to verify.
    from a proof refactor, bug fix or documentation correction. Identify the
    smallest contribution that meets the goal. Keep independent follow-ups
    separate and record dependencies that affect feasibility.
-4. Record the proposed next action and the contributor's authority. When
+4. Map requirements to their actual stage and owner. Read the invoked
+   workflow and check triggers, paths and targets when they determine what
+   must be checked. Distinguish what is due before the first verification,
+   before submission, on the hosted PR or at downstream integration.
+   Include the permitted runner, exact evidence due now and later gates.
+   Use the [contribution contract](assets/contribution-contract.md) when
+   a handoff needs a record. Reuse equivalent receiving-project evidence.
+5. Record the proposed next action and the contributor's authority. When
    prior discussion is required or the search reveals an unresolved overlap,
    identify what to ask or wait for the relevant decision. Check the project's
    rules for the intended venue before drafting public prose, including text

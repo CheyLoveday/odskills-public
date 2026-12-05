@@ -728,6 +728,251 @@
     "reason": "Markdown navigation belongs to link management"
   },
   {
+    "id": "mathlib-discovery-quaternion",
+    "prompt": "Before defining an integral Hamilton quaternion library in Lean, find what exists in my pinned Mathlib and identify the remaining norm-p construction.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Nontrivial representation and supplier discovery before implementation"
+  },
+  {
+    "id": "mathlib-discovery-stalled",
+    "prompt": "My Lean proof is stalled because I cannot find a theorem about a multiplicative norm; search the pinned library for an existing abstraction and exact adapters.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Unknown formal supplier and possible representation change"
+  },
+  {
+    "id": "mathlib-discovery-version",
+    "prompt": "A theorem suggested by an online search is not recognised by my pinned Lean checker; determine whether it is available and permitted here.",
+    "target_skill": "discover-mathlib",
+    "should_activate": true,
+    "reason": "Version and policy validation"
+  },
+  {
+    "id": "mathlib-discovery-known",
+    "prompt": "Use this already verified declaration with these exact imports and unchanged checker policy to close this routine Lean goal.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Known, current supplier; ordinary proof writing"
+  },
+  {
+    "id": "mathlib-discovery-audit",
+    "prompt": "Audit the mathematical statement of an already compiled Lean theorem against the paper, without looking for a new supplier or changing its proof.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Independent semantic correspondence audit alone"
+  },
+  {
+    "id": "mathlib-discovery-portfolio",
+    "prompt": "Find new research connections across independent projects when no receiving theorem has been identified.",
+    "target_skill": "discover-mathlib",
+    "should_activate": false,
+    "reason": "Cross-project mathematical discovery, not a fixed library obligation"
+  },
+  {
+    "id": "bounded-math-round-prepare",
+    "prompt": "Prepare one bounded attack on our first open lemma. Find our round template and choose a suitable runbook and adverse control.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": true,
+    "reason": "The user wants a filled research brief and a choice of method"
+  },
+  {
+    "id": "bounded-math-round-resume",
+    "prompt": "Resume the counting round. A new receipt excludes only interior fibres. Decide what to attack next and carry out one paper check.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": true,
+    "reason": "New evidence changes the outstanding mathematical obligation"
+  },
+  {
+    "id": "bounded-math-round-direct",
+    "prompt": "Given an injection from a finite set into three points, what is its cardinality upper bound?",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "Direct consequence of a supplied hypothesis"
+  },
+  {
+    "id": "bounded-math-round-specified-check",
+    "prompt": "Check by substitution whether x = -1 refutes this exact implication on the integers.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "A fully specified witness check can use the falsification specialist directly"
+  },
+  {
+    "id": "bounded-math-round-audit",
+    "prompt": "Independently audit the completeness of this fixed finite certificate and give a verdict on its claimed domain.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": false,
+    "reason": "A standalone evidence audit already has a specific method and deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-direct",
+    "prompt": "Find which values in this offset family reduce to square factors and state the exceptional primes.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-near-miss",
+    "prompt": "Check this already stated polynomial factorisation for a dropped denominator.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-recurrence-direct",
+    "prompt": "Hunt for missing length-four blocks and a short recurrence across these ordered trajectories.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-recurrence-near-miss",
+    "prompt": "Audit my certificate that this supplied recurrence excludes a residue on every reachable phase.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-direct",
+    "prompt": "Find the smallest forbidden combinations of flags on the same source and exhibit a witness for each deletion.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-near-miss",
+    "prompt": "Calculate the separate marginal frequencies of these flags, with no joint claim.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-density-direct",
+    "prompt": "Explain why the pass rate changes after selecting survivors and compare on a common eligible denominator.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-density-near-miss",
+    "prompt": "Find inclusion-minimal combinations that are impossible on each fully enumerated source.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-direct",
+    "prompt": "Which fields can I drop without changing the next output after any legal sequence of operations?",
+    "target_skill": "discover-predictive-states",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-near-miss",
+    "prompt": "Replay the formal proof of this supplied, fully specified quotient without changing it.",
+    "target_skill": "discover-predictive-states",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-incidence-direct",
+    "prompt": "Recover the witness graph and its filled faces, and compare cycles with the weighted violation profile.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-incidence-near-miss",
+    "prompt": "Prove a limiting density for this arithmetic family; the finite graph has already been computed.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "python-package-contract-direct",
+    "prompt": "Prepare the packaging contract for this CLI. Users install tool-kit, import toolkit, and run tk. Preserve those surfaces and document the backend and version source.",
+    "target_skill": "define-python-package-contract",
+    "should_activate": true,
+    "reason": "Establishes the installed package contract for a packaging migration"
+  },
+  {
+    "id": "python-package-contract-nearby",
+    "prompt": "Our package metadata and commands are already agreed. Turn these implementation tickets into small waves with dependencies and acceptance checks.",
+    "target_skill": "define-python-package-contract",
+    "should_activate": false,
+    "reason": "Planning uses the existing package contract as input"
+  },
+  {
+    "id": "python-package-build-direct",
+    "prompt": "Build the wheel and source archive from this reviewed Python commit into a clean output location. List the tools, files and SHA-256 digests.",
+    "target_skill": "build-python-distributions",
+    "should_activate": true,
+    "reason": "Produces an exact artifact set from source"
+  },
+  {
+    "id": "python-package-build-nearby",
+    "prompt": "I already have the wheel and sdist for this candidate. Check those exact files and run the installed command from both.",
+    "target_skill": "build-python-distributions",
+    "should_activate": false,
+    "reason": "Installed verification takes the existing files as its input"
+  },
+  {
+    "id": "python-package-verify-direct",
+    "prompt": "A JSON resource is present in the checkout, but users report it is missing after pip install. Check this wheel and sdist and exercise the resource from each install.",
+    "target_skill": "verify-python-distributions",
+    "should_activate": true,
+    "reason": "Checks artifact contents and actual installed use"
+  },
+  {
+    "id": "python-package-verify-nearby",
+    "prompt": "Compare two fresh builds from this fixed source and report whether the raw wheel and sdist bytes match.",
+    "target_skill": "verify-python-distributions",
+    "should_activate": false,
+    "reason": "The requested evidence is rebuild repeatability"
+  },
+  {
+    "id": "python-package-seal-direct",
+    "prompt": "Bundle these tested Python distributions and receipts so a reviewer can recheck the candidate ID and file hashes from the retained files alone.",
+    "target_skill": "seal-python-release-candidate",
+    "should_activate": true,
+    "reason": "Binds verified bytes and evidence for release custody"
+  },
+  {
+    "id": "python-package-seal-nearby",
+    "prompt": "Review this diff in our offline candidate verifier and report correctness issues and missing tests.",
+    "target_skill": "seal-python-release-candidate",
+    "should_activate": false,
+    "reason": "The requested output is a code review"
+  },
+  {
+    "id": "python-package-publish-direct",
+    "prompt": "Upload these approved files to our disposable TestPyPI project using its configured Trusted Publisher. Record the attempt.",
+    "target_skill": "publish-python-distributions",
+    "should_activate": true,
+    "reason": "Requests an authorised upload with exact artifacts and a target"
+  },
+  {
+    "id": "python-package-publish-nearby",
+    "prompt": "The upload job finished yesterday. Download the two files it sent and compare them with this candidate inventory.",
+    "target_skill": "publish-python-distributions",
+    "should_activate": false,
+    "reason": "The requested operation is read-only registry confirmation"
+  },
+  {
+    "id": "python-package-readback-direct",
+    "prompt": "Check whether TestPyPI serves both exact files for this name and version. Use the approved SHA-256s and tell me if either download differs.",
+    "target_skill": "verify-python-index-release",
+    "should_activate": true,
+    "reason": "Requires exact-version readback against independent expected bytes"
+  },
+  {
+    "id": "python-package-readback-nearby",
+    "prompt": "The reviewed wheel and sdist are ready. Trigger the approved upload workflow for the named target and return the run record.",
+    "target_skill": "verify-python-index-release",
+    "should_activate": false,
+    "reason": "The requested endpoint is the upload attempt"
+  },
+  {
     "id": "upstream-scope-match",
     "prompt": "Before I pick up this mathlib issue, check whether anyone already did or proposed the work and tell me the smallest upstream contribution.",
     "target_skill": "scope-upstream-contribution",

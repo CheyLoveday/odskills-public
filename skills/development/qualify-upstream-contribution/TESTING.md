@@ -17,3 +17,13 @@ review from the final head and its fork CI. The later staging log named the
 new regression module. See `tests/upstream-contributions/mathlib/README.md`
 in the source repository. The replay inspected hosted evidence. Independent
 Lean execution and native discovery remain unverified.
+
+## 5 December 2026
+
+The guided review bound historical receipts to their checked inputs,
+rejected an unavailable remote-only Lean check and left changed statement,
+axiom and consumer obligations open.
+
+The recheck used read-only historical and synthetic records. The
+comparison did not establish improvement over an unguided evaluator.
+See the source repository's upstream contribution recheck.

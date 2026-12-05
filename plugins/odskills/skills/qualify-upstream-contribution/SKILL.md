@@ -21,12 +21,15 @@ Establish missing requirements from the repository when possible.
 
 1. Bind the candidate to the upstream repository and target branch, base
    and head SHAs, and the relevant toolchain, dependency pins and platform.
+   Record the verification base and patch inputs when they differ from the
+   PR base or head.
    Inspect the outgoing diff. Describe dirty inputs separately and identify
    any diff or working-tree state needed to interpret local checks. For hosted
    CI distinguish a head run, a test merge with its inputs and a queue run.
 2. Map the contract and repository requirements to concrete evidence. Record
    what each check exercised, its input identity, command or run link, result
-   and any skips or exclusions. Use target-documented commands and a
+   and any skips or exclusions. Reconcile checks due at the requested stage
+   and carry later gates forward with their owner and trigger. Use target-documented commands and a
    discriminating test at the affected caller boundary where appropriate.
    Inspect candidate scripts and workflows before executing them, and stay
    within the user's authority for execution and remote effects.
@@ -36,7 +39,9 @@ Establish missing requirements from the repository when possible.
    `audit-computational-evidence` can check finite verification coverage.
    `select-code-tests` can help choose checks. Reconcile the actual
    deliverables and scope, including limitations. A passing build alone
-   establishes build success for its inputs.
+   establishes build success for its inputs. For theorem, proof,
+   performance or consumer changes in Lean, use the
+   [Lean evidence guide](references/lean-evidence.md).
 4. If independent review is required or requested, bind it to the actual
    diff and acceptance criteria. Use an existing matched review or request
    an independent review through the authorized channel when available.

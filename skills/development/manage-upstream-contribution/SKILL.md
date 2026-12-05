@@ -35,8 +35,11 @@ sufficient evidence and a verified outgoing diff.
    prepare permitted local material within the requested scope. Fork creation,
    pushing, opening or editing a PR, posting a reply, rerunning CI, rewriting
    a branch, requesting review, joining a queue and merging are distinct effects.
-   Use existing authority for the requested action and verify its resulting
-   URL, base, head and state. When authorization or a required gate is
+   Bind the authority to the actual action, destination, disclosure scope
+   and candidate. A maintainer invitation, review approval or passing CI
+   can satisfy a project condition. The user authorizes contributor actions.
+   Check the gates due for this action and verify its resulting URL, base,
+   head and state. When authorization or a required gate is
    missing, give any permitted local material and the concrete blocker. Use
    `qualify-upstream-contribution` when a readiness record needs repair.
 3. Interpret status on the revision the host currently evaluates. Record
@@ -63,7 +66,10 @@ sufficient evidence and a verified outgoing diff.
    destination before assigning a final disposition. A test merge or passing
    staging run may precede landing. A squash or rebase can change commit
    identities. Inspect the landed code or declaration when ancestry alone is
-   inconclusive. Track draft, open, queued, merged and closed-without-merge.
+   inconclusive. For a proposed downstream effect, check the receiving
+   declaration, assumptions and caller at the destination. Record an
+   additive result, replacement premise or integrated discharge at its
+   actual scope. Track draft, open, queued, merged and closed-without-merge.
    If landing is reported and the destination cannot be verified, record the
    reported state and the missing evidence. Verify each dependent change's
    actual prerequisite, then re-evaluate its base, outgoing diff, checks and

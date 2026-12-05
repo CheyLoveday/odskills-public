@@ -1,5 +1,53 @@
 {
   "canonical_files": {
+    "skills/analyse-density-and-dependence/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/analyse-density-and-dependence/LICENSE"
+    },
+    "skills/analyse-density-and-dependence/SKILL.md": {
+      "sha256": "eefe13e26a149eeb348534bb9e73736116405167dc30fbb38264ac87ce5f03f2",
+      "source": "skills/mathematics/analyse-density-and-dependence/SKILL.md"
+    },
+    "skills/analyse-density-and-dependence/TESTING.md": {
+      "sha256": "116e1a10ea522ebbee7fbb81af123275009c8f8bbf7f18e0e5a5dd782d15bdf0",
+      "source": "skills/mathematics/analyse-density-and-dependence/TESTING.md"
+    },
+    "skills/analyse-density-and-dependence/cases/replay.md": {
+      "sha256": "d9ec4c0d87720091b6a2fea87cbc91f844c63b46931e20b9fddd390062d915f9",
+      "source": "skills/mathematics/analyse-density-and-dependence/cases/replay.md"
+    },
+    "skills/analyse-density-and-dependence/metadata.yaml": {
+      "sha256": "0c678121f2e6037231ecd5827cbe41825e2b0bfbecccfb6ded0065bc717f9127",
+      "source": "skills/mathematics/analyse-density-and-dependence/metadata.yaml"
+    },
+    "skills/analyse-density-and-dependence/references/conditioning.md": {
+      "sha256": "491ddb2215deb96872706cc751f3c4a9f6739ef171cb5c146786a267dca95fe0",
+      "source": "skills/mathematics/analyse-density-and-dependence/references/conditioning.md"
+    },
+    "skills/analyse-finite-structures/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/analyse-finite-structures/LICENSE"
+    },
+    "skills/analyse-finite-structures/SKILL.md": {
+      "sha256": "97a3a08eeaa22a45a5d3b902680a1c8f406c7ea95839da22405a0ffaa0387945",
+      "source": "skills/mathematics/analyse-finite-structures/SKILL.md"
+    },
+    "skills/analyse-finite-structures/TESTING.md": {
+      "sha256": "097745cc2f1cdd54e1de5fabb704b35657a4163d1b8a7b1c73622067fdbd167f",
+      "source": "skills/mathematics/analyse-finite-structures/TESTING.md"
+    },
+    "skills/analyse-finite-structures/cases/replay.md": {
+      "sha256": "441ca531ab78fe959440ca4ff033f53afb885b7678c1aefa92c74dc774814750",
+      "source": "skills/mathematics/analyse-finite-structures/cases/replay.md"
+    },
+    "skills/analyse-finite-structures/metadata.yaml": {
+      "sha256": "5d1a97ae9208894962085dd6aa806e37c01ef52bf4ca581db8f8b55b49496121",
+      "source": "skills/mathematics/analyse-finite-structures/metadata.yaml"
+    },
+    "skills/analyse-finite-structures/references/incidence-and-weights.md": {
+      "sha256": "2b3385895128f7c9be9f62c4c7653db5d3ab2f865d33bc8e7cc7c8d4ae1aa79b",
+      "source": "skills/mathematics/analyse-finite-structures/references/incidence-and-weights.md"
+    },
     "skills/attack-mathematical-claim/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/mathematics/attack-mathematical-claim/LICENSE"
@@ -64,6 +112,26 @@
       "sha256": "9abf598f9b97efdb0e938d1ede73cdcbefff3520b718490a3aab7c8e04d79d21",
       "source": "skills/mathematics/audit-mathematical-claim/references/inference-boundaries.md"
     },
+    "skills/build-python-distributions/SKILL.md": {
+      "sha256": "bcd1c627e5e3e22d09c10e217f703fbc795b2ae04e4d62989bd1b5f78f95fb91",
+      "source": "skills/development/build-python-distributions/SKILL.md"
+    },
+    "skills/build-python-distributions/TESTING.md": {
+      "sha256": "f38e658678199ed45e61b5ae47a846235651959995d854619535c517f384bb41",
+      "source": "skills/development/build-python-distributions/TESTING.md"
+    },
+    "skills/build-python-distributions/metadata.yaml": {
+      "sha256": "9cfbbf273842423dd5bc1288359ccbf7d09997b4a29455eb6d90aaba3b2d77eb",
+      "source": "skills/development/build-python-distributions/metadata.yaml"
+    },
+    "skills/build-python-distributions/runbooks/isolated-build.md": {
+      "sha256": "fdc57c5d962b558ec923ab05f496a2d42e8d75f1864a7d54aef7811afe425a42",
+      "source": "skills/development/build-python-distributions/runbooks/isolated-build.md"
+    },
+    "skills/build-python-distributions/runbooks/rebuild-comparison.md": {
+      "sha256": "8c9657aeb14e96c4d5c74ab97dfecd1ef64b685b64d8c06244f8c5753f7d7bc2",
+      "source": "skills/development/build-python-distributions/runbooks/rebuild-comparison.md"
+    },
     "skills/chey-skill-creator/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/skill-engineering/chey-skill-creator/LICENSE"
@@ -87,6 +155,30 @@
     "skills/debug-code-systematically/metadata.yaml": {
       "sha256": "e89f8b6bbc6447d0308424b1390e0ea7c2adba10d554eec3a3d25dae526c481e",
       "source": "skills/development/debug-code-systematically/metadata.yaml"
+    },
+    "skills/define-python-package-contract/SKILL.md": {
+      "sha256": "f73d3a4e901acba115e984d09d686170911e8d04b738a19e391677f3c66d0d6b",
+      "source": "skills/development/define-python-package-contract/SKILL.md"
+    },
+    "skills/define-python-package-contract/TESTING.md": {
+      "sha256": "62823485608518f9700c3af01cbf15d70338886eb079a2e005c1e9175ff1df46",
+      "source": "skills/development/define-python-package-contract/TESTING.md"
+    },
+    "skills/define-python-package-contract/assets/package-contract.md": {
+      "sha256": "73dec1e58fa5f43e9ce9eda43e950d07feee417b0fd80ce102b26f4b5c29f94f",
+      "source": "skills/development/define-python-package-contract/assets/package-contract.md"
+    },
+    "skills/define-python-package-contract/metadata.yaml": {
+      "sha256": "5e6b512ae6f1b838ff7b9809d8b74e49c22157bd2f0d45042ad382b85025d2fc",
+      "source": "skills/development/define-python-package-contract/metadata.yaml"
+    },
+    "skills/define-python-package-contract/runbooks/package-development-waves.md": {
+      "sha256": "ecb661506017fe2769e14f297a784b4a13f3ef7eb5fc219c13ad1852ff681d96",
+      "source": "skills/development/define-python-package-contract/runbooks/package-development-waves.md"
+    },
+    "skills/define-python-package-contract/runbooks/package-setup.md": {
+      "sha256": "738b904f68f021c196712e96a73bfc07ef9a6604b5c3d13ae8a3c3b1cb8c981f",
+      "source": "skills/development/define-python-package-contract/runbooks/package-setup.md"
     },
     "skills/derive-structural-invariants/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
@@ -124,6 +216,30 @@
       "sha256": "460753d71a3ec67d02bdd398fb164fe9f6d2cd1b2a0f1f757e21058dd425dbf2",
       "source": "skills/development/design-computational-strategy/references/strategy-mechanisms.md"
     },
+    "skills/discover-algebraic-identities/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-algebraic-identities/LICENSE"
+    },
+    "skills/discover-algebraic-identities/SKILL.md": {
+      "sha256": "f86ca80568a67f72ca2406af34fde1e0593e50a59bb01312ac7927e299ac98b8",
+      "source": "skills/mathematics/discover-algebraic-identities/SKILL.md"
+    },
+    "skills/discover-algebraic-identities/TESTING.md": {
+      "sha256": "a834004b583505b6a6e6e536dc314622fe6b87783c25965dee365820ab2546be",
+      "source": "skills/mathematics/discover-algebraic-identities/TESTING.md"
+    },
+    "skills/discover-algebraic-identities/cases/replay.md": {
+      "sha256": "b01a264f245ba8351240909ecfaa29c4e424b467b2288431da0fec903ba45dec",
+      "source": "skills/mathematics/discover-algebraic-identities/cases/replay.md"
+    },
+    "skills/discover-algebraic-identities/metadata.yaml": {
+      "sha256": "157039282cba15093c0ef9175c3b809d77c018dcf0c80d2996e8101c6267589f",
+      "source": "skills/mathematics/discover-algebraic-identities/metadata.yaml"
+    },
+    "skills/discover-algebraic-identities/references/square-factors.md": {
+      "sha256": "90d559a6028f48fdb0ec9e7cb3889a826c5897f855c52b96a1b831b2e840b435",
+      "source": "skills/mathematics/discover-algebraic-identities/references/square-factors.md"
+    },
     "skills/discover-cross-project-connections/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/mathematics/discover-cross-project-connections/LICENSE"
@@ -151,6 +267,110 @@
     "skills/discover-cross-project-connections/references/handoff-and-comparison.md": {
       "sha256": "c3e7c336d76e1a1f47f84b828bd187383971baff5f54ef8274e06dbf37cfbf87",
       "source": "skills/mathematics/discover-cross-project-connections/references/handoff-and-comparison.md"
+    },
+    "skills/discover-joint-obstructions/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-joint-obstructions/LICENSE"
+    },
+    "skills/discover-joint-obstructions/SKILL.md": {
+      "sha256": "575739abc2b2d62b084c8aa214954ec71897f198177045c15d146814322de334",
+      "source": "skills/mathematics/discover-joint-obstructions/SKILL.md"
+    },
+    "skills/discover-joint-obstructions/TESTING.md": {
+      "sha256": "ed86f3599e272d72e79c704ba0810161a7a858b1ac704a28e90b71fe0f607cac",
+      "source": "skills/mathematics/discover-joint-obstructions/TESTING.md"
+    },
+    "skills/discover-joint-obstructions/cases/replay.md": {
+      "sha256": "dc606db9441ec9712fdd0fb12c18785dfb4fb0edfd103ece0cb8fe70e52466c4",
+      "source": "skills/mathematics/discover-joint-obstructions/cases/replay.md"
+    },
+    "skills/discover-joint-obstructions/metadata.yaml": {
+      "sha256": "8ef00f4e0cf1ee25763ba308ee5f22b3953b01f1a0d1dcd9cb8dd91f3e6bb988",
+      "source": "skills/mathematics/discover-joint-obstructions/metadata.yaml"
+    },
+    "skills/discover-joint-obstructions/references/deletion-witnesses.md": {
+      "sha256": "f90c63f9e204632f5e6ce6931ee3e565810c97edbb03decffa4cdd9bd51b31b4",
+      "source": "skills/mathematics/discover-joint-obstructions/references/deletion-witnesses.md"
+    },
+    "skills/discover-mathlib/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-mathlib/LICENSE"
+    },
+    "skills/discover-mathlib/SKILL.md": {
+      "sha256": "bef902015c09f40e45912c6a1301204bbabdaa9663c2f83103c4bb76dab2cf4c",
+      "source": "skills/mathematics/discover-mathlib/SKILL.md"
+    },
+    "skills/discover-mathlib/TESTING.md": {
+      "sha256": "123d0ae599181fddbe98ab2796c827e6fd4ba7f353deeba577a3bc3683d39701",
+      "source": "skills/mathematics/discover-mathlib/TESTING.md"
+    },
+    "skills/discover-mathlib/assets/discovery-ledger.md": {
+      "sha256": "656d3778429fdc3be716625cd2663a5eefcc23df56587fd07cb2a043113f3dd4",
+      "source": "skills/mathematics/discover-mathlib/assets/discovery-ledger.md"
+    },
+    "skills/discover-mathlib/examples/quaternion.md": {
+      "sha256": "e5ffd8277107672382b1dea96a30e5572641eb56d66b6408debbc401920b1e5b",
+      "source": "skills/mathematics/discover-mathlib/examples/quaternion.md"
+    },
+    "skills/discover-mathlib/examples/search-tactics.lean": {
+      "sha256": "9bb928e95d84a7400b02b28a9b4288c9d040e7975271b88d0e4e9f4321c6d2a3",
+      "source": "skills/mathematics/discover-mathlib/examples/search-tactics.lean"
+    },
+    "skills/discover-mathlib/metadata.yaml": {
+      "sha256": "d8d7c9d2b0db2ca62bd4aa2b665f8e64e95c292736f195f053c1a6b94f6b20dc",
+      "source": "skills/mathematics/discover-mathlib/metadata.yaml"
+    },
+    "skills/discover-mathlib/references/search-and-probe.md": {
+      "sha256": "2b5a8938ebf7498fb030b92561edb500e3b99028c191e5693a53a4301e20c506",
+      "source": "skills/mathematics/discover-mathlib/references/search-and-probe.md"
+    },
+    "skills/discover-motifs-and-recurrences/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/LICENSE"
+    },
+    "skills/discover-motifs-and-recurrences/SKILL.md": {
+      "sha256": "25ef798f19fbbc83cb212616bdb5f8666767c5725fe81798f68e84dc9bdd4b63",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/SKILL.md"
+    },
+    "skills/discover-motifs-and-recurrences/TESTING.md": {
+      "sha256": "92d349efceeeac79ef177d94982315aaae7a7d07c269299da2ff5d54d9326d46",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/TESTING.md"
+    },
+    "skills/discover-motifs-and-recurrences/cases/replay.md": {
+      "sha256": "0001d515e78d55028a451207a3afd139a52469bdc44c78464b6cf522deac0091",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/cases/replay.md"
+    },
+    "skills/discover-motifs-and-recurrences/metadata.yaml": {
+      "sha256": "0cd9c22952c2a82ba2db941cecdc0143b9674f7dd94da88efe146e4887a35097",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/metadata.yaml"
+    },
+    "skills/discover-motifs-and-recurrences/references/two-tracks.md": {
+      "sha256": "cd7c09c5e05a05751765c058d349b6c17cb0ae559bf597d1e041f66d7123d3d0",
+      "source": "skills/mathematics/discover-motifs-and-recurrences/references/two-tracks.md"
+    },
+    "skills/discover-predictive-states/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/discover-predictive-states/LICENSE"
+    },
+    "skills/discover-predictive-states/SKILL.md": {
+      "sha256": "0d5e94cb48d3c7bb44d2850f62c1d755136224de5c19c439464a833d643d65de",
+      "source": "skills/mathematics/discover-predictive-states/SKILL.md"
+    },
+    "skills/discover-predictive-states/TESTING.md": {
+      "sha256": "5e3f2b73249a51e36e76ff776e07dd06104fb2695d7e4dd926941abedb22b8ce",
+      "source": "skills/mathematics/discover-predictive-states/TESTING.md"
+    },
+    "skills/discover-predictive-states/cases/replay.md": {
+      "sha256": "1363198f8db9478bf31104686ad4135e537445badfa63910dc6ce28417d17735",
+      "source": "skills/mathematics/discover-predictive-states/cases/replay.md"
+    },
+    "skills/discover-predictive-states/metadata.yaml": {
+      "sha256": "abc6e1abcb90763e964e3d9d1b5db66065188646aadb8578a1243bb33384bbf2",
+      "source": "skills/mathematics/discover-predictive-states/metadata.yaml"
+    },
+    "skills/discover-predictive-states/references/refine-partitions.md": {
+      "sha256": "c2667c234f4d47dba566b03c77dbf3f30db4983886d1310807f63a58e5e580f2",
+      "source": "skills/mathematics/discover-predictive-states/references/refine-partitions.md"
     },
     "skills/functional-core-design/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
@@ -245,11 +465,11 @@
       "source": "skills/development/link-management/scripts/check_links.py"
     },
     "skills/manage-upstream-contribution/SKILL.md": {
-      "sha256": "6dc9d10316f6f8f090164899e6e2fe40dfdfcd6705d1860dd5563d1e19607945",
+      "sha256": "7e0b90f94fe5c2340576f70ad2879d953fa53a2f5b74d17c59364194f39aac8a",
       "source": "skills/development/manage-upstream-contribution/SKILL.md"
     },
     "skills/manage-upstream-contribution/TESTING.md": {
-      "sha256": "1d89c50b891cc4ec3d1638dd595e4bd4dd4a999b1b23fe0ee14e51eb3c4005c4",
+      "sha256": "15481ce60153283a2722233414886509999413a960e22e011cd905c21e64de92",
       "source": "skills/development/manage-upstream-contribution/TESTING.md"
     },
     "skills/manage-upstream-contribution/metadata.yaml": {
@@ -336,17 +556,37 @@
       "sha256": "8b9219b569602e5826c881a09fe67e926d8fa75536f0829d8b286ced180b7c24",
       "source": "skills/development/profile-lean-kernel/references/checker-boundaries.md"
     },
+    "skills/publish-python-distributions/SKILL.md": {
+      "sha256": "fbaad1bf0b6a4730f5819310ea49d3a6e0c338a0256385a1cbcadfc250603376",
+      "source": "skills/development/publish-python-distributions/SKILL.md"
+    },
+    "skills/publish-python-distributions/TESTING.md": {
+      "sha256": "603a7e6fa7487ec4aec2afab921df9059e51de5d743a223b101bd77a472352dd",
+      "source": "skills/development/publish-python-distributions/TESTING.md"
+    },
+    "skills/publish-python-distributions/metadata.yaml": {
+      "sha256": "57d2609f27c1135bb6df3f5897cb0203a4e8d41522ee0ce9f4222b89395788a4",
+      "source": "skills/development/publish-python-distributions/metadata.yaml"
+    },
+    "skills/publish-python-distributions/runbooks/trusted-publishing.md": {
+      "sha256": "13aacb688fe0a3a7726a5cf02c72c516479687d47407f3baad8c36aff8a36a2e",
+      "source": "skills/development/publish-python-distributions/runbooks/trusted-publishing.md"
+    },
     "skills/qualify-upstream-contribution/SKILL.md": {
-      "sha256": "ba2e7f9c882817dfa1aa042c3c3a1df4ea24d9915170c3649c408d1c1712995a",
+      "sha256": "b793da97f94e0900c8636a9781a31d45c9bcf7c7e32617c2fcc97a4b0a6a0073",
       "source": "skills/development/qualify-upstream-contribution/SKILL.md"
     },
     "skills/qualify-upstream-contribution/TESTING.md": {
-      "sha256": "35910771bb7dc5e5a552d471a93c69cd1d6d252e2ea20d7f22fc24a5323ac1fc",
+      "sha256": "582b690e9ec1e8ece8689439b9637a32d8128b1f3760915577a0760e13d17a4f",
       "source": "skills/development/qualify-upstream-contribution/TESTING.md"
     },
     "skills/qualify-upstream-contribution/metadata.yaml": {
       "sha256": "eaa65396aa5b761b74a563764264efbdd6c107dee9df3d011d1c1000654a1c42",
       "source": "skills/development/qualify-upstream-contribution/metadata.yaml"
+    },
+    "skills/qualify-upstream-contribution/references/lean-evidence.md": {
+      "sha256": "f47d1e3c41fc1bc884c61d53dad62a204030676c9e7d27f086f7142945e1341f",
+      "source": "skills/development/qualify-upstream-contribution/references/lean-evidence.md"
     },
     "skills/reframe-mathematical-bottleneck/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
@@ -420,17 +660,61 @@
       "sha256": "e31ef2e51dc6e0b0c8464c5c41609efaf3aed3d4f58260400bb089ad5144f309",
       "source": "skills/development/review-code-change/metadata.yaml"
     },
+    "skills/run-bounded-math-round/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/mathematics/run-bounded-math-round/LICENSE"
+    },
+    "skills/run-bounded-math-round/SKILL.md": {
+      "sha256": "e6ef9c6a417f4d65e76aecaa2885846da3a89a51d0b888743b5f6048c1956d43",
+      "source": "skills/mathematics/run-bounded-math-round/SKILL.md"
+    },
+    "skills/run-bounded-math-round/TESTING.md": {
+      "sha256": "8ff2f5bf5bfd8b4e4368a511abb55e6ed05a8ed7d720459de475f322fc3c8673",
+      "source": "skills/mathematics/run-bounded-math-round/TESTING.md"
+    },
+    "skills/run-bounded-math-round/assets/round-brief.md": {
+      "sha256": "81fb587cdaac52f5b64ae292bdc2bb163ed9cd9a8befbf93e59e0cab498d5874",
+      "source": "skills/mathematics/run-bounded-math-round/assets/round-brief.md"
+    },
+    "skills/run-bounded-math-round/metadata.yaml": {
+      "sha256": "364feffeba5da72d467f65fa32c97cbda13cbcd34531883ed2486d1ea5045fb0",
+      "source": "skills/mathematics/run-bounded-math-round/metadata.yaml"
+    },
     "skills/scope-upstream-contribution/SKILL.md": {
-      "sha256": "26c818ca712ebd68ab5f41a790653783de8cfe25282f1b3665b10ef31668e933",
+      "sha256": "10e4ec7073a8be3825f65dc00f09e9f2cd3132933ee1392098fc6d9f07bfd270",
       "source": "skills/development/scope-upstream-contribution/SKILL.md"
     },
     "skills/scope-upstream-contribution/TESTING.md": {
-      "sha256": "3be2ef899f6bc1a4f1c39fce0b2f5c829a602f78511a0ca6241f2ed4fb7a80f8",
+      "sha256": "bea6f8e0b4403347133512efa8b8f38063ae4546f23333af741f6b38f85f973d",
       "source": "skills/development/scope-upstream-contribution/TESTING.md"
+    },
+    "skills/scope-upstream-contribution/assets/contribution-contract.md": {
+      "sha256": "85e0cc68d2b685b199b2e5111b13fe1716066f83afb84a78bd66b5e31309915a",
+      "source": "skills/development/scope-upstream-contribution/assets/contribution-contract.md"
     },
     "skills/scope-upstream-contribution/metadata.yaml": {
       "sha256": "6c963fd3a9ee949acb3221dd3804ae6d944dc406ce1695a62c14d324377c7a7e",
       "source": "skills/development/scope-upstream-contribution/metadata.yaml"
+    },
+    "skills/seal-python-release-candidate/SKILL.md": {
+      "sha256": "a1aaa9b63891dc26e613d2a32efca4e529320e4846706a08602c195df967fd8b",
+      "source": "skills/development/seal-python-release-candidate/SKILL.md"
+    },
+    "skills/seal-python-release-candidate/TESTING.md": {
+      "sha256": "fd6d01efbfa0a4982b5f387257f329265c6b4259010ce787f25158ec546f8f42",
+      "source": "skills/development/seal-python-release-candidate/TESTING.md"
+    },
+    "skills/seal-python-release-candidate/assets/candidate-receipt.md": {
+      "sha256": "a60341592eeb9be26d41598be0a59ded429dd54bc35e7a566c365f66927ac1ac",
+      "source": "skills/development/seal-python-release-candidate/assets/candidate-receipt.md"
+    },
+    "skills/seal-python-release-candidate/metadata.yaml": {
+      "sha256": "8b2cafa60eafb5c19969fdf5b460bebe3813d09cef6e140e79a237c2a9751a1f",
+      "source": "skills/development/seal-python-release-candidate/metadata.yaml"
+    },
+    "skills/seal-python-release-candidate/runbooks/candidate-custody.md": {
+      "sha256": "e600cdedf2997d460f54dbfd680b94de22326f854f5601de6d0a55f47a9ee943",
+      "source": "skills/development/seal-python-release-candidate/runbooks/candidate-custody.md"
     },
     "skills/select-code-tests/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
@@ -476,6 +760,42 @@
       "sha256": "4f77735cf81f7a166fb3e038aa24e0d10886a0454d8d48c3032ca1b0764b7ea3",
       "source": "skills/skill-engineering/skill-tester/scripts/check_skill.py"
     },
+    "skills/verify-python-distributions/SKILL.md": {
+      "sha256": "59c26aad20d8928fd3b2f6f232c5de9f36eef77858a365498aef64f6b1f5a8cc",
+      "source": "skills/development/verify-python-distributions/SKILL.md"
+    },
+    "skills/verify-python-distributions/TESTING.md": {
+      "sha256": "704a14aadc7bbef8e5461bdaeb015a43c446252c53b1db639667bf549044db8c",
+      "source": "skills/development/verify-python-distributions/TESTING.md"
+    },
+    "skills/verify-python-distributions/metadata.yaml": {
+      "sha256": "eead4f659fb2d1b61220c2f0b640086ddf45b88eaf802293c747ffd872c77365",
+      "source": "skills/development/verify-python-distributions/metadata.yaml"
+    },
+    "skills/verify-python-distributions/runbooks/archive-and-metadata.md": {
+      "sha256": "a5b1d6ebcf112c45caa2ce55659c5b730a9d1166a073a5cc29efc6f2c610746b",
+      "source": "skills/development/verify-python-distributions/runbooks/archive-and-metadata.md"
+    },
+    "skills/verify-python-distributions/runbooks/clean-installs.md": {
+      "sha256": "14c6f377d6d7fe411dce13ee682281164b830da5ae8f675225e8bfa6f5389553",
+      "source": "skills/development/verify-python-distributions/runbooks/clean-installs.md"
+    },
+    "skills/verify-python-index-release/SKILL.md": {
+      "sha256": "c914d9c00fd28d347db88581018241b929e3bfbe6a94c9aad6d6101cd0140c68",
+      "source": "skills/development/verify-python-index-release/SKILL.md"
+    },
+    "skills/verify-python-index-release/TESTING.md": {
+      "sha256": "486cad2d339206d412c6cd698ba1acd55c4b27e378a2bd18dc883b37a6cbe1b9",
+      "source": "skills/development/verify-python-index-release/TESTING.md"
+    },
+    "skills/verify-python-index-release/metadata.yaml": {
+      "sha256": "9b9f71f81217d54cf32249097145ee5f0fa75169c11405271333110b966f0187",
+      "source": "skills/development/verify-python-index-release/metadata.yaml"
+    },
+    "skills/verify-python-index-release/runbooks/exact-version-readback.md": {
+      "sha256": "1903687002628dfe6c303d6ea0c7c02018f3e1ada26c5ad9379f7636bd57bcf2",
+      "source": "skills/development/verify-python-index-release/runbooks/exact-version-readback.md"
+    },
     "skills/write-lean-proofs/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/mathematics/write-lean-proofs/LICENSE"
@@ -497,10 +817,10 @@
       "source": "skills/mathematics/write-lean-proofs/references/proof-form-choices.md"
     }
   },
-  "canonical_package_count": 24,
+  "canonical_package_count": 38,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "a4f29acf6036376b64511b12172d5ae337bcbda67163582a5337d69912ea6d0f",
+  "input_sha256": "438813719647368e757b27906ba548bd5fa944a98b173d0a7bfee867b82b7428",
   "schema_version": 1,
-  "version": "0.1.0-experimental.ha4f29acf6036"
+  "version": "0.1.0-experimental.h438813719647"
 }
