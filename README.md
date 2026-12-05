@@ -38,6 +38,19 @@ groups six independent workflows. Choose the one that produces the evidence you 
 | Information needed to predict future legal operations | [Discover predictive states](skills/mathematics/discover-predictive-states/SKILL.md) |
 | Witness graphs, topology and weighted finite ensembles | [Analyse finite structures](skills/mathematics/analyse-finite-structures/SKILL.md) |
 
+## External upstream contributions
+
+Choose the skill for the decision at hand. Start with an existing scoped
+record when it already contains the evidence you need.
+
+| Need | Skill |
+| --- | --- |
+| Find an open target and establish the receiving requirements | [Scope an upstream contribution](skills/development/scope-upstream-contribution/SKILL.md) |
+| Qualify a concrete diff and its verification evidence | [Qualify an upstream contribution](skills/development/qualify-upstream-contribution/SKILL.md) |
+| Prepare an authorised GitHub action or reconcile reviews, checks and landing | [Manage an upstream contribution](skills/development/manage-upstream-contribution/SKILL.md) |
+
+[GitHub contribution collection](collections/github-contributions.yaml) · [Lean contribution collection](collections/lean-github-contributions.yaml) · [Evaluation cases](tests/upstream-contributions/README.md)
+
 ## Python packaging and release assurance
 
 Each skill owns a separate packaging decision. The

@@ -179,6 +179,17 @@ Invoke `$discover-mathlib` for the standalone copy or
 The [testing record](../skills/mathematics/discover-mathlib/TESTING.md) gives
 a probe and the exact Lean and Mathlib pins used to check it.
 
+## Upstream contribution skills
+
+Choose `scope-upstream-contribution`, `qualify-upstream-contribution` or
+`manage-upstream-contribution` from the
+[repository packages](../README.md#external-upstream-contributions).
+With the [Codex plugin](#install-the-codex-plugin), use a release pin that
+includes these skills. The standalone route copies the complete selected
+folder, including its form or method guide. Start with the
+[replay cases](../tests/upstream-contributions/README.md) when validating
+a newly installed copy.
+
 ## First application
 
 Ask `audit-computational-evidence` to check a claimed exclusion for all
