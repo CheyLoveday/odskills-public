@@ -29,6 +29,11 @@ Find the owning project's instructions, current theorem or frontier entry, prima
    These are examples. Use a project-specific runbook or direct reasoning when it fits better. A standalone installation can complete the brief using the source and methods available to it.
 4. **Carry out the selected work when requested.** Keep the decisive derivation, witness, or executed check with its actual bounds and evidence location. Preserve failures and uncovered cases. After a material result, failed premise, or resource stop, revisit the decision *before* spending effort on the next method. Which obligations did the result settle, reopen, or leave independent? Keep, switch, finish directly, or stop on that basis. If a different target becomes interesting, give it its own statement and preserve the status of the original.
 
+When reviewers disagree about a load-bearing premise, preserve their original
+records and turn the difference into one bounded question. Use the
+[disputed witness example](assets/disputed-witness.md) to distinguish an
+individual observation, the claimed joint premise and the next check.
+
 ## Outputs
 
 Return the filled brief for preparation. For an executed or resumed round, append the result, what changed for the original claim, and its first remaining obligation or completed deduction. Identify which resources were actually read and what each contributed. Keep a proposed change to a maintained board or claim ledger separate from a project update that was requested and performed.

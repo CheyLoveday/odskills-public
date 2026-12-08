@@ -24,3 +24,13 @@ old result and identities; do not silently relabel it as a check of the revision
 Bounded computation cannot replace a missing general lemma. A compiled weaker
 statement cannot establish an unbridged stronger claim. Recommendations cannot
 waive the consuming project's acceptance or execution rules.
+
+
+## Disputed premise
+
+Record the exact inference in dispute and the evidence, witness and scope each
+reviewer actually checked. Keep both reviews with their original inputs. A
+receiving audit can accept supported individual observations and leave the
+joint premise open until a common witness or a complete exclusion is checked.
+If a check resolves the disagreement, record its result alongside the original
+reviews. See the [disputed witness example](disputed-witness.md).

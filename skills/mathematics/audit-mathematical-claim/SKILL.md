@@ -41,7 +41,7 @@ edits or status promotion. State authorship and actual review independence.
 5. For a material computational or Lean bridge, select
    `audit-computational-evidence` or `audit-lean-correspondence` only when useful
    and available. Inspect suitable existing evidence directly when sufficient.
-   For actual multi-source handoffs, read [handoff checks](references/handoffs.md).
+   For multi-source handoffs or a disputed premise, read [handoff checks](references/handoffs.md).
    Missing tools block dependent verification, not independently reviewable work.
 6. Locate and classify each finding: false mathematical implication, missing
    premise, scope/reconstruction gap, implementation defect, representation or

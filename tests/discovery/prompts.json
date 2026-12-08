@@ -1013,5 +1013,19 @@
     "target_skill": "manage-upstream-contribution",
     "should_activate": false,
     "reason": "Local prose drafting without submission preparation or lifecycle management."
+  },
+  {
+    "id": "round-disputed-source-witness",
+    "prompt": "Two reviews disagree whether the same residue is used throughout a modular argument. Prepare one bounded follow-up for the exact disputed premise.",
+    "target_skill": "run-bounded-math-round",
+    "should_activate": true,
+    "reason": "An evidence conflict changes the next bounded research question"
+  },
+  {
+    "id": "audit-disputed-shared-witness",
+    "prompt": "Audit the inference from two independently reviewed residue observations to a joint witness and record which results survive.",
+    "target_skill": "audit-mathematical-claim",
+    "should_activate": true,
+    "reason": "Audit an exact inference across two reviewed sources"
   }
 ]
