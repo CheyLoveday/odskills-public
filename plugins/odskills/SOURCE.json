@@ -525,7 +525,7 @@
       "source": "skills/development/plan-development-work/LICENSE"
     },
     "skills/plan-development-work/SKILL.md": {
-      "sha256": "f6c4e09d88d165c9cc3accc267902059ddadd20b4a7c4daea2bb46b57f501775",
+      "sha256": "76b467c93f12f458ea5bbc39bec4a0e26ddcd0001f36feb2ced448c087baed95",
       "source": "skills/development/plan-development-work/SKILL.md"
     },
     "skills/plan-development-work/assets/pr.md": {
@@ -761,15 +761,15 @@
       "source": "skills/mathematics/run-bounded-math-round/metadata.yaml"
     },
     "skills/scope-upstream-contribution/SKILL.md": {
-      "sha256": "10e4ec7073a8be3825f65dc00f09e9f2cd3132933ee1392098fc6d9f07bfd270",
+      "sha256": "27116044ffb1effda71894df2bd0e4e7ccdf9b7ed0063eeb0e1c3d02dee029a0",
       "source": "skills/development/scope-upstream-contribution/SKILL.md"
     },
     "skills/scope-upstream-contribution/TESTING.md": {
-      "sha256": "bea6f8e0b4403347133512efa8b8f38063ae4546f23333af741f6b38f85f973d",
+      "sha256": "1e3937887f8ab4764ee19a1e5f6b034fe529b0693d105c892856ca01fed48daa",
       "source": "skills/development/scope-upstream-contribution/TESTING.md"
     },
     "skills/scope-upstream-contribution/assets/contribution-contract.md": {
-      "sha256": "85e0cc68d2b685b199b2e5111b13fe1716066f83afb84a78bd66b5e31309915a",
+      "sha256": "5b9f9d734f68a01af4915fd8786e2cfe9af71a4b1bfea9cd46b8ef2e09ee4040",
       "source": "skills/development/scope-upstream-contribution/assets/contribution-contract.md"
     },
     "skills/scope-upstream-contribution/metadata.yaml": {
@@ -801,7 +801,7 @@
       "source": "skills/development/select-code-tests/LICENSE"
     },
     "skills/select-code-tests/SKILL.md": {
-      "sha256": "b393b78502f4ef104e3f4fbb7b46653ef8df9dceed8dbb032046a44db5c50449",
+      "sha256": "499140153fed2cdce72ba1932737a677bbefb11027c8d95184b2701556cc2fac",
       "source": "skills/development/select-code-tests/SKILL.md"
     },
     "skills/select-code-tests/metadata.yaml": {
@@ -912,7 +912,7 @@
   "canonical_package_count": 39,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "a9fd849849f19e01f6d7a2f1a0282598df2ef1d1d7cefe8a63698d347f7c82ab",
+  "input_sha256": "c2ff37627ae1bbaa53bfc3d3e3f3498d649958e0beb0e5f364031b48f931ed62",
   "schema_version": 1,
-  "version": "0.1.0-experimental.ha9fd849849f1"
+  "version": "0.1.0-experimental.hc2ff37627ae1"
 }

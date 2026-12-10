@@ -14,6 +14,10 @@ or `prepare-development-handover` for resuming work from its current state.
 
 ## Inputs
 
+For external contributions, use the receiving project's staged contribution
+contract to plan the work. Use `scope-upstream-contribution` if a material
+requirement or the submission route is unsettled.
+
 Identify the requested outcome/documents, existing issue/plan and acceptance
 requirements, current source or supplied snapshot, relevant interfaces/callers,
 project instructions, preserved work and permissions already granted. Read

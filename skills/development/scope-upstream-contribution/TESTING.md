@@ -28,3 +28,12 @@ and hosted checks.
 The recheck used read-only historical and synthetic records. The
 comparison did not establish improvement over an unguided evaluator.
 See the source repository's upstream contribution recheck.
+
+## 10 December 2026
+
+A fresh read-only Codex turn explicitly read the skill and the contribution
+contract. On synthetic inputs it kept a conditional project-wide Lean
+discharge report at submission, scheduled the same report in the first
+candidate check when required, and reused a settled intake for test selection.
+The corresponding routing prompts are in the source repository's discovery
+fixtures. No Lean builds or upstream submission were part of the replay.

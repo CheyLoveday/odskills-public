@@ -11,6 +11,10 @@ Use to select or assess evidence for a particular software change or public-beha
 
 ## Inputs
 
+For external contributions, use the current contribution contract to identify
+which checks are due and who owns them. Use `scope-upstream-contribution`
+when a requirement changes the check and is unsettled.
+
 Identify the exact change and immutable revision or working state; public interfaces and consumers; risk and supported environments; existing tests and independent expected outcomes; permitted effects, test cost and required project gates. Distinguish local iteration from a candidate acceptance or release check. If the source or target is unavailable, report the missing evidence instead of inventing a check result.
 
 ## Procedure

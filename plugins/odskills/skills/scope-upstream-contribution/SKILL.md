@@ -41,9 +41,14 @@ snapshot. A fork, mirror, old handoff or issue title is a lead to verify.
    workflow and check triggers, paths and targets when they determine what
    must be checked. Distinguish what is due before the first verification,
    before submission, on the hosted PR or at downstream integration.
-   Include the permitted runner, exact evidence due now and later gates.
-   Use the [contribution contract](assets/contribution-contract.md) when
-   a handoff needs a record. Reuse equivalent receiving-project evidence.
+   Record the smallest check that satisfies the requirements due now, with
+   exact targets, required evidence and a permitted runner. For Lean, track
+   focused module, statement and axiom checks separately from any
+   project-wide discharge report. The receiving rules decide when each is due.
+   An earlier diagnostic leaves the later gate in place unless the receiving
+   project accepts its evidence. Use the
+   [contribution contract](assets/contribution-contract.md) for a handoff.
+   Reuse equivalent receiving-project evidence.
 5. Record the proposed next action and the contributor's authority. When
    prior discussion is required or the search reveals an unresolved overlap,
    identify what to ask or wait for the relevant decision. Check the project's
