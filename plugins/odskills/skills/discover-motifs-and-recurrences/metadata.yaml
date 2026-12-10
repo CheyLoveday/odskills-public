@@ -1,0 +1,15 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: One fresh application with an adverse variant and two description-level routing checks passed.
+  evidence: TESTING.md
+tags:
+  - mathematics
+  - pattern-discovery
+  - recurrence
+examples:
+  - "Hunt for missing length-four blocks and a short recurrence across these ordered trajectories."
+related:
+  - derive-structural-invariants
+  - audit-computational-evidence
+  - discover-predictive-states

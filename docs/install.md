@@ -132,6 +132,16 @@ reviewed package outside discovery paths, then follow the
 [standalone replacement](#install-one-skill) or [plugin rollback](#replace-or-roll-back-the-plugin)
 procedure for the relevant route.
 
+## Bounded mathematical research rounds
+
+Install the complete `skills/mathematics/run-bounded-math-round` folder as a
+[standalone skill](#install-one-skill) or use `$odskills:run-bounded-math-round`
+in the [Codex plugin](#install-the-codex-plugin). Both routes include the
+[fillable round note](../skills/mathematics/run-bounded-math-round/assets/round-brief.md).
+For example, ask “Prepare one bounded attack on the first open lemma in this
+project. Use our round template and select the appropriate skills and runbooks.”
+To resume, supply the previous brief and the new evidence.
+
 ## Mathematical reframing
 
 The standalone `reframe-mathematical-bottleneck` skill is available in
@@ -159,6 +169,26 @@ policy only exposes its instructions when explicitly selected. Keep
 other guidance and source access matched. Compare the qualified
 transfers, rejected matches, and remaining obligations.
 [Paired-run guide](../skills/mathematics/discover-cross-project-connections/references/handoff-and-comparison.md)
+
+## Mathlib discovery
+
+For [standalone installation](#install-one-skill), select
+`skills/mathematics/discover-mathlib` at a reviewed revision that includes it.
+Invoke `$discover-mathlib` for the standalone copy or
+`$odskills:discover-mathlib` for the [plugin](#install-the-codex-plugin).
+The [testing record](../skills/mathematics/discover-mathlib/TESTING.md) gives
+a probe and the exact Lean and Mathlib pins used to check it.
+
+## Upstream contribution skills
+
+Choose `scope-upstream-contribution`, `qualify-upstream-contribution` or
+`manage-upstream-contribution` from the
+[repository packages](../README.md#external-upstream-contributions).
+With the [Codex plugin](#install-the-codex-plugin), use a release pin that
+includes these skills. The standalone route copies the complete selected
+folder, including its form or method guide. Start with the
+[replay cases](../tests/upstream-contributions/README.md) when validating
+a newly installed copy.
 
 ## First application
 
@@ -192,3 +222,12 @@ The local checks on 23 November 2026 used Codex CLI 0.169.1 and Python
   explicitly referenced plugin-cache, and portable handoff packages.
   The installed link checker passed the valid-anchor case and rejected a
   stale anchor from three package paths.
+
+## Scientific manuscript reviewer
+
+Install `skills/manuscript/review-scientific-manuscript` from the
+release pin, or enable the full odskills marketplace plugin. The
+[runbook and master prompt](../skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md)
+and [record examples](../skills/manuscript/review-scientific-manuscript/assets/records.md)
+travel with the package. Use the GitHub release's Open Math OS project
+ZIP for the `.skill/` layout and the one-skill ZIP for URL import.

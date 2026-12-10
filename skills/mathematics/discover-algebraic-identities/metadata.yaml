@@ -1,0 +1,15 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: One fresh application with an adverse variant and two description-level routing checks passed.
+  evidence: TESTING.md
+tags:
+  - mathematics
+  - pattern-discovery
+  - algebraic-identity
+examples:
+  - "Find which values in this offset family reduce to square factors and state the exceptional primes."
+related:
+  - derive-structural-invariants
+  - lamport-plus
+  - attack-mathematical-claim

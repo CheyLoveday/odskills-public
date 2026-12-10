@@ -1,4 +1,8 @@
 status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Lean 4.35.0 checked a decoder handoff and a path-cancellation refactor. Broader transfer remains open.
+  evidence: TESTING.md
 tags:
   - lean
   - theorem-proving
