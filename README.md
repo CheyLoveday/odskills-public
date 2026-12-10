@@ -56,6 +56,8 @@ record when it already contains the evidence you need.
 
 ## Python packaging and release assurance
 
+The six skills ship in
+[v0.1.0-alpha.11](https://github.com/CheyLoveday/odskills-public/releases/tag/v0.1.0-alpha.11).
 Each skill owns a separate packaging decision. The
 [fresh-chat check](docs/python-packaging-activation.md) and
 [earlier packaging pilot](docs/python-packaging-codex-pilot.md) show where the

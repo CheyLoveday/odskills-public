@@ -57,3 +57,20 @@ trial. The installed cache and native skill list are checked again after the
 refresh.
 
 The resulting projection is `0.1.0-experimental.h9fec7ab9b755`. The library validator, catalogue and plugin checks, byte-identical regeneration, and all 53 repository unit tests passed.
+
+## Released skill packages
+
+The six skills first shipped together in
+[v0.1.0-alpha.8](https://github.com/CheyLoveday/odskills-public/releases/tag/v0.1.0-alpha.8).
+On 10 December 2026, the source archive and Codex ZIP from
+[v0.1.0-alpha.11](https://github.com/CheyLoveday/odskills-public/releases/tag/v0.1.0-alpha.11)
+were downloaded and checked against the release's `SHA256SUMS`. The 29 files in
+the six released skill directories matched private and public main, the
+reviewed pilot packages, and the two installed Codex bundles. The public
+bundle version is 0.1.0-experimental.hc2ff37627ae1. The personal bundle version
+is 0.1.6-experimental.hc2ff37627ae1.
+
+This check compared shipped and installed skill files. The real build and
+installed-use results above come from the 2 December fixture. The
+[4 December activation check](python-packaging-activation.md) records
+independent discovery and responses to adverse cases.
