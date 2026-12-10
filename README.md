@@ -11,6 +11,9 @@ show which behavioral checks are recorded and where more testing is needed.
 When a skill has a `TESTING.md`, open it alongside `SKILL.md` for the tested
 revision, results and replay guidance.
 
+The published catalogue is a reviewed subset of the private skill library.
+See the [contributor guide](CONTRIBUTING.md) for how changes are tested and promoted.
+
 | Area | Examples |
 | --- | --- |
 | Development | Plan work, debug, review changes, verify releases and diagnose bottlenecks. |
@@ -19,7 +22,7 @@ revision, results and replay guidance.
 
 ```mermaid
 flowchart LR
-    S["Editable skills/"] --> C["Catalogue"]
+    S["Published skills/"] --> C["Catalogue"]
     S --> P["Generated plugin package"]
     S --> T["Pinned project or handoff"]
 ```

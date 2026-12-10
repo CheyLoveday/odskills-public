@@ -1,10 +1,14 @@
 # Contributing
 
-Choose one outcome. Update an existing skill if it already covers the outcome.
-Give a new package a unique lowercase hyphenated ID and a `SKILL.md` with
-`name` and `description` in YAML frontmatter. State when to use it, its inputs,
-procedure, outputs, verification and stopping conditions. Put optional detail
-in linked resources and add matching and non-matching discovery cases.
+Use this repository's issues to propose changes or report problems. Skill
+development, testing and review take place in the private source
+repository. The maintainer lands the qualified change on private `main`
+and then promotes the cleared packages. Every public skill directory must
+match its source at the recorded private commit.
+
+Choose one outcome and reuse a skill if it already covers that outcome.
+Give a new package a unique lowercase hyphenated ID, its own entrypoint,
+linked resources as needed, and matching and non-matching discovery cases.
 
 ## Local checks
 
@@ -21,7 +25,7 @@ python tools/build_plugin.py --check
 python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
-After a package change, stage the intended skill files. Move the previous
+After copying the approved packages from private, stage the intended skill files. Move the previous
 generated `plugins/odskills` directory to a backup outside the checkout,
 then regenerate it with `python tools/build_plugin.py --output plugins/odskills`
 before running the plugin check. Commit the source and generated files together.
