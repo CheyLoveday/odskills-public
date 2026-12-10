@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "packet_sha256": "dc66c99b6faf26901f400660ac5c27e6c04f6491e491b8c1580e3f681b2f9736",
+  "summary": "Appendix A provides two timing observations.",
+  "strengths": [
+    "Both observed values are printed."
+  ],
+  "limitations": [
+    "This synthetic example used one shared context and no external computation."
+  ],
+  "passes": [
+    {
+      "role": "R1",
+      "status": "completed",
+      "isolation": "limited",
+      "model": "synthetic demonstration",
+      "context": "shared-example",
+      "scope": "Appendix A"
+    },
+    {
+      "role": "R2",
+      "status": "completed",
+      "isolation": "limited",
+      "model": "synthetic demonstration",
+      "context": "shared-example",
+      "scope": "Appendix A"
+    },
+    {
+      "role": "R3",
+      "status": "completed",
+      "isolation": "limited",
+      "model": "synthetic demonstration",
+      "context": "shared-example",
+      "scope": "Appendix A"
+    }
+  ],
+  "observations": [
+    {
+      "id": "R3-1",
+      "role": "R3",
+      "anchor": "Appendix A",
+      "claim_ids": [
+        "C-1"
+      ],
+      "evidence_ids": [
+        "E-Appendix"
+      ],
+      "observation": "The two timings are printed without a unit.",
+      "consequence": "A reader cannot interpret their time scale.",
+      "remedy": "Label the numbers with the protocol's time unit.",
+      "verification": "observed_in_supplied_material",
+      "visibility": "author-facing",
+      "routes": [],
+      "checks": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-1",
+      "root": "timing-unit",
+      "owner": "R3",
+      "kind": "reporting",
+      "anchor": "Appendix A",
+      "observation": "The two timings are printed without a unit.",
+      "consequence": "A reader cannot interpret their time scale.",
+      "remedy": "Label the numbers with the protocol's time unit.",
+      "recheck": "Compare the revised label with the time-collection protocol.",
+      "claim_ids": [
+        "C-1"
+      ],
+      "evidence_ids": [
+        "E-Appendix"
+      ],
+      "source_ids": [
+        "R3-1"
+      ],
+      "dissent": [],
+      "verification": "observed_in_supplied_material",
+      "severity": "minor",
+      "assessment": "unsupported",
+      "visibility": "author-facing",
+      "reassessment": "open",
+      "checks": []
+    }
+  ]
+}

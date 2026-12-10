@@ -3,7 +3,7 @@
 [![Zenodo DOI for odskills v0.1.0-alpha.6](https://zenodo.org/badge/DOI/10.5281/zenodo.24752987.svg)](https://doi.org/10.5281/zenodo.24752987)
 
 Open, reusable agent skills for software development, mathematics, Lean and
-skill engineering. Each skill is an experimental, portable `SKILL.md` package.
+scientific manuscript review, and skill engineering. Each skill is an experimental, portable `SKILL.md` package.
 Browse the [catalogue](catalogue/skills.md) or open the
 [released runbooks and templates](#released-runbooks-and-templates).
 The [evaluation labels](CONTRIBUTING.md#evaluation-labels)
@@ -66,6 +66,16 @@ workflows were exercised.
 | Bind verified bytes and evidence to a reusable candidate | [seal-python-release-candidate](skills/development/seal-python-release-candidate/SKILL.md) |
 | Attempt an authorised upload of the approved files | [publish-python-distributions](skills/development/publish-python-distributions/SKILL.md) |
 | Confirm the files served by an index against the expected bytes | [verify-python-index-release](skills/development/verify-python-index-release/SKILL.md) |
+
+## Scientific manuscript review
+
+[Review a scientific manuscript](skills/manuscript/review-scientific-manuscript/SKILL.md)
+uses three internal passes for contribution, inference and reproducibility.
+The [runbook and master prompt](skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md)
+produce one source-anchored author report and keep verification evidence
+separate. The [record examples](skills/manuscript/review-scientific-manuscript/assets/records.md)
+and [synthetic test scope](skills/manuscript/review-scientific-manuscript/TESTING.md)
+ship with the skill.
 
 ## Released runbooks and templates
 

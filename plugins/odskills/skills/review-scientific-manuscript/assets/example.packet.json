@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "units-example",
+  "revision": "v1",
+  "date": "2026-12-10",
+  "manuscript_locator": "Appendix A",
+  "manuscript_sha256": "182104dbc26f01b5e820254987b641356286f9bae9e8818069fb5b7d7ffa1356",
+  "venue": "synthetic author-side pilot",
+  "checklist": "No venue checklist selected",
+  "environment": "read only",
+  "budget": "no execution",
+  "scope": "Appendix A and its two timings",
+  "permission": {
+    "context": "author_side",
+    "processing": "approved",
+    "approved_by": "fixture owner",
+    "policy_basis": "synthetic example",
+    "handling": "local draft only",
+    "disclosure": "author-facing only",
+    "execution_authorized": false
+  },
+  "evidence": [
+    {
+      "id": "E-Appendix",
+      "locator": "Synthetic Appendix A reports trial readings (1, 2) without indicating seconds.",
+      "state": "supplied",
+      "sha256": "182104dbc26f01b5e820254987b641356286f9bae9e8818069fb5b7d7ffa1356",
+      "visibility": "author-facing"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C-1",
+      "anchor": "Appendix A",
+      "wording": "Trial readings are 1 and 2.",
+      "kind": "descriptive",
+      "evidence_ids": [
+        "E-Appendix"
+      ],
+      "depends_on": [],
+      "interpretations": [
+        "Descriptive time values"
+      ],
+      "surviving_support": [
+        "Both numerical values are printed in the appendix."
+      ]
+    }
+  ]
+}
