@@ -660,6 +660,42 @@
       "sha256": "e31ef2e51dc6e0b0c8464c5c41609efaf3aed3d4f58260400bb089ad5144f309",
       "source": "skills/development/review-code-change/metadata.yaml"
     },
+    "skills/review-scientific-manuscript/LICENSE": {
+      "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
+      "source": "skills/manuscript/review-scientific-manuscript/LICENSE"
+    },
+    "skills/review-scientific-manuscript/SKILL.md": {
+      "sha256": "6f5c8934114b6e392de9943d3b614df656ae3569fb50314d848cc0dbf0a6d1cc",
+      "source": "skills/manuscript/review-scientific-manuscript/SKILL.md"
+    },
+    "skills/review-scientific-manuscript/TESTING.md": {
+      "sha256": "5c5aeaf8af308ed198de8bac3d1c90effa017d9caec84c4b27be26a4f11d5b39",
+      "source": "skills/manuscript/review-scientific-manuscript/TESTING.md"
+    },
+    "skills/review-scientific-manuscript/assets/example.packet.json": {
+      "sha256": "945af63d9e77ab0100d85c9d50c101102d77a9e6a919d42a44d2cacc4074cab4",
+      "source": "skills/manuscript/review-scientific-manuscript/assets/example.packet.json"
+    },
+    "skills/review-scientific-manuscript/assets/example.review.json": {
+      "sha256": "1d2f205db1ce9a36c07afba1405dec563a5ac5c4d4899ca9110bb76052757170",
+      "source": "skills/manuscript/review-scientific-manuscript/assets/example.review.json"
+    },
+    "skills/review-scientific-manuscript/assets/records.md": {
+      "sha256": "89574e55314d13a45996692665a752d678db1680c66719b3092f1667212375bc",
+      "source": "skills/manuscript/review-scientific-manuscript/assets/records.md"
+    },
+    "skills/review-scientific-manuscript/metadata.yaml": {
+      "sha256": "0e9bef44727a6a02541fe0110462955740825fd1d97c32a889d1d11ec2f3958f",
+      "source": "skills/manuscript/review-scientific-manuscript/metadata.yaml"
+    },
+    "skills/review-scientific-manuscript/runbooks/scientific-manuscript-review.md": {
+      "sha256": "04163da7d97afc7537c4ea71c0e2a340dcde627370611f89a4fb64391708c2ef",
+      "source": "skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md"
+    },
+    "skills/review-scientific-manuscript/scripts/review_records.py": {
+      "sha256": "17779031077d07336d9f8fcd72cc8a0af323dd46954c5070baa22c0a06f0f4db",
+      "source": "skills/manuscript/review-scientific-manuscript/scripts/review_records.py"
+    },
     "skills/run-bounded-math-round/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
       "source": "skills/mathematics/run-bounded-math-round/LICENSE"
@@ -817,10 +853,10 @@
       "source": "skills/mathematics/write-lean-proofs/references/proof-form-choices.md"
     }
   },
-  "canonical_package_count": 38,
+  "canonical_package_count": 39,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "438813719647368e757b27906ba548bd5fa944a98b173d0a7bfee867b82b7428",
+  "input_sha256": "ae6f68ab614d72a42d29acf26836c400206dc69751cfba9d5bd01745ad358007",
   "schema_version": 1,
-  "version": "0.1.0-experimental.h438813719647"
+  "version": "0.1.0-experimental.hae6f68ab614d"
 }

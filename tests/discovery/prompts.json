@@ -1013,5 +1013,47 @@
     "target_skill": "manage-upstream-contribution",
     "should_activate": false,
     "reason": "Local prose drafting without submission preparation or lifecycle management."
+  },
+  {
+    "id": "mn-review-substantive",
+    "prompt": "Review this frozen scientific paper for contribution, design, inference and reproducibility. Give me one author-facing report.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": true,
+    "reason": "Full scientific manuscript review"
+  },
+  {
+    "id": "mn-review-indirect",
+    "prompt": "Can you tell whether the experimental paper's claims follow from the supplied methods, table, code and validation split?",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": true,
+    "reason": "Substantive review across claims and evidence"
+  },
+  {
+    "id": "mn-review-copyedit",
+    "prompt": "Copyedit the abstract for grammar only. Keep its scientific claims intact.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Copyediting has a narrower owner"
+  },
+  {
+    "id": "mn-review-proof-only",
+    "prompt": "Independently check this single theorem and its proposed proof against the stated assumptions.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Isolated mathematical audit"
+  },
+  {
+    "id": "mn-review-code-diff",
+    "prompt": "Review this pinned Python diff for bugs and give actionable code comments.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Specific code-change review"
+  },
+  {
+    "id": "mn-review-venue-format",
+    "prompt": "Format the citations for the journal and fix heading styles. Only edit layout and citation formatting.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Journal formatting only"
   }
 ]

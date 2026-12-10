@@ -758,6 +758,34 @@
       ]
     },
     {
+      "description": "Review a scientific manuscript for contribution and interpretation, design and inference, and reproducibility and reporting. Produce one source-anchored author-facing report from three internal passes. Use for a substantive manuscript review with a frozen packet. Use the relevant specialist for an isolated proof, code diff, copyedit, or journal formatting task.",
+      "domain": "manuscript",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Three-pass synthesis, adverse controls and Lean correspondence passed on synthetic inputs. Real confidential and cross-discipline cases remain outside the evaluated scope.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Review this frozen manuscript for scientific contribution, inference and reproducibility, then give one consolidated author response."
+      ],
+      "name": "review-scientific-manuscript",
+      "path": "skills/manuscript/review-scientific-manuscript/SKILL.md",
+      "related": [
+        "audit-mathematical-claim",
+        "attack-mathematical-claim",
+        "audit-computational-evidence",
+        "review-code-change",
+        "write-lean-proofs",
+        "audit-lean-correspondence"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "manuscript",
+        "scientific-review"
+      ]
+    },
+    {
       "description": "Prepare, carry out, or resume one bounded mathematical research attack on an open claim. Fill the project's round template, choose skills and runbooks for the current proof gap, and revise the choice when evidence changes. Use a direct calculation, a specified counterexample check, or a standalone proof audit on its own.",
       "domain": "mathematics",
       "evaluation": {

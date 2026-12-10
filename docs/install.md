@@ -222,3 +222,12 @@ The local checks on 23 November 2026 used Codex CLI 0.169.1 and Python
   explicitly referenced plugin-cache, and portable handoff packages.
   The installed link checker passed the valid-anchor case and rejected a
   stale anchor from three package paths.
+
+## Scientific manuscript reviewer
+
+Install `skills/manuscript/review-scientific-manuscript` from the
+release pin, or enable the full odskills marketplace plugin. The
+[runbook and master prompt](../skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md)
+and [record examples](../skills/manuscript/review-scientific-manuscript/assets/records.md)
+travel with the package. Use the GitHub release's Open Math OS project
+ZIP for the `.skill/` layout and the one-skill ZIP for URL import.
