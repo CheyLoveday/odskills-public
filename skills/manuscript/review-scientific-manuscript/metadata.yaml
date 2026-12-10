@@ -1,0 +1,18 @@
+status: experimental
+tags:
+  - manuscript
+  - scientific-review
+examples:
+  - Review this frozen manuscript for scientific contribution, inference and reproducibility, then give one consolidated author response.
+related:
+  - audit-mathematical-claim
+  - attack-mathematical-claim
+  - audit-computational-evidence
+  - review-code-change
+  - write-lean-proofs
+  - audit-lean-correspondence
+requirements: []
+evaluation:
+  status: more-tests-needed
+  note: Three-pass synthesis, adverse controls and Lean correspondence passed on synthetic inputs. Real confidential and cross-discipline cases remain outside the evaluated scope.
+  evidence: TESTING.md

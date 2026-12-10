@@ -672,20 +672,6 @@
     "reason": "Reader reconstruction and transfer"
   },
   {
-    "id": "lamport-plus-notebook-to-proof",
-    "prompt": "Our notebook jumps from a repeated remainder to a witness. Turn the scratch work into a proof my first-year class can reconstruct.",
-    "target_skill": "lamport-plus",
-    "should_activate": true,
-    "reason": "A reader needs the mathematical argument and its missing inference"
-  },
-  {
-    "id": "lamport-plus-lean-to-prose",
-    "prompt": "Here is a finished Lean declaration. Explain the argument in ordinary mathematics to someone who has never seen a tactic.",
-    "target_skill": "lamport-plus",
-    "should_activate": true,
-    "reason": "The requested output is a reader-facing proof from a formal source"
-  },
-  {
     "id": "lamport-plus-light",
     "prompt": "Give a structured proof that an integer with even square is even, with the odd-square witness explicit.",
     "target_skill": "lamport-plus",
@@ -817,5 +803,271 @@
     "target_skill": "run-bounded-math-round",
     "should_activate": false,
     "reason": "A standalone evidence audit already has a specific method and deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-direct",
+    "prompt": "Find which values in this offset family reduce to square factors and state the exceptional primes.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-algebraic-identity-near-miss",
+    "prompt": "Check this already stated polynomial factorisation for a dropped denominator.",
+    "target_skill": "discover-algebraic-identities",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-recurrence-direct",
+    "prompt": "Hunt for missing length-four blocks and a short recurrence across these ordered trajectories.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-recurrence-near-miss",
+    "prompt": "Audit my certificate that this supplied recurrence excludes a residue on every reachable phase.",
+    "target_skill": "discover-motifs-and-recurrences",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-direct",
+    "prompt": "Find the smallest forbidden combinations of flags on the same source and exhibit a witness for each deletion.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-joint-obstruction-near-miss",
+    "prompt": "Calculate the separate marginal frequencies of these flags, with no joint claim.",
+    "target_skill": "discover-joint-obstructions",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-density-direct",
+    "prompt": "Explain why the pass rate changes after selecting survivors and compare on a common eligible denominator.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-density-near-miss",
+    "prompt": "Find inclusion-minimal combinations that are impossible on each fully enumerated source.",
+    "target_skill": "analyse-density-and-dependence",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-direct",
+    "prompt": "Which fields can I drop without changing the next output after any legal sequence of operations?",
+    "target_skill": "discover-predictive-states",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-predictive-state-near-miss",
+    "prompt": "Replay the formal proof of this supplied, fully specified quotient without changing it.",
+    "target_skill": "discover-predictive-states",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "pattern-incidence-direct",
+    "prompt": "Recover the witness graph and its filled faces, and compare cycles with the weighted violation profile.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": true,
+    "reason": "The requested discovery outcome is the skill's primary deliverable"
+  },
+  {
+    "id": "pattern-incidence-near-miss",
+    "prompt": "Prove a limiting density for this arithmetic family; the finite graph has already been computed.",
+    "target_skill": "analyse-finite-structures",
+    "should_activate": false,
+    "reason": "The specified task calls for a different deliverable"
+  },
+  {
+    "id": "python-package-contract-direct",
+    "prompt": "Prepare the packaging contract for this CLI. Users install tool-kit, import toolkit, and run tk. Preserve those surfaces and document the backend and version source.",
+    "target_skill": "define-python-package-contract",
+    "should_activate": true,
+    "reason": "Establishes the installed package contract for a packaging migration"
+  },
+  {
+    "id": "python-package-contract-nearby",
+    "prompt": "Our package metadata and commands are already agreed. Turn these implementation tickets into small waves with dependencies and acceptance checks.",
+    "target_skill": "define-python-package-contract",
+    "should_activate": false,
+    "reason": "Planning uses the existing package contract as input"
+  },
+  {
+    "id": "python-package-build-direct",
+    "prompt": "Build the wheel and source archive from this reviewed Python commit into a clean output location. List the tools, files and SHA-256 digests.",
+    "target_skill": "build-python-distributions",
+    "should_activate": true,
+    "reason": "Produces an exact artifact set from source"
+  },
+  {
+    "id": "python-package-build-nearby",
+    "prompt": "I already have the wheel and sdist for this candidate. Check those exact files and run the installed command from both.",
+    "target_skill": "build-python-distributions",
+    "should_activate": false,
+    "reason": "Installed verification takes the existing files as its input"
+  },
+  {
+    "id": "python-package-verify-direct",
+    "prompt": "A JSON resource is present in the checkout, but users report it is missing after pip install. Check this wheel and sdist and exercise the resource from each install.",
+    "target_skill": "verify-python-distributions",
+    "should_activate": true,
+    "reason": "Checks artifact contents and actual installed use"
+  },
+  {
+    "id": "python-package-verify-nearby",
+    "prompt": "Compare two fresh builds from this fixed source and report whether the raw wheel and sdist bytes match.",
+    "target_skill": "verify-python-distributions",
+    "should_activate": false,
+    "reason": "The requested evidence is rebuild repeatability"
+  },
+  {
+    "id": "python-package-seal-direct",
+    "prompt": "Bundle these tested Python distributions and receipts so a reviewer can recheck the candidate ID and file hashes from the retained files alone.",
+    "target_skill": "seal-python-release-candidate",
+    "should_activate": true,
+    "reason": "Binds verified bytes and evidence for release custody"
+  },
+  {
+    "id": "python-package-seal-nearby",
+    "prompt": "Review this diff in our offline candidate verifier and report correctness issues and missing tests.",
+    "target_skill": "seal-python-release-candidate",
+    "should_activate": false,
+    "reason": "The requested output is a code review"
+  },
+  {
+    "id": "python-package-publish-direct",
+    "prompt": "Upload these approved files to our disposable TestPyPI project using its configured Trusted Publisher. Record the attempt.",
+    "target_skill": "publish-python-distributions",
+    "should_activate": true,
+    "reason": "Requests an authorised upload with exact artifacts and a target"
+  },
+  {
+    "id": "python-package-publish-nearby",
+    "prompt": "The upload job finished yesterday. Download the two files it sent and compare them with this candidate inventory.",
+    "target_skill": "publish-python-distributions",
+    "should_activate": false,
+    "reason": "The requested operation is read-only registry confirmation"
+  },
+  {
+    "id": "python-package-readback-direct",
+    "prompt": "Check whether TestPyPI serves both exact files for this name and version. Use the approved SHA-256s and tell me if either download differs.",
+    "target_skill": "verify-python-index-release",
+    "should_activate": true,
+    "reason": "Requires exact-version readback against independent expected bytes"
+  },
+  {
+    "id": "python-package-readback-nearby",
+    "prompt": "The reviewed wheel and sdist are ready. Trigger the approved upload workflow for the named target and return the run record.",
+    "target_skill": "verify-python-index-release",
+    "should_activate": false,
+    "reason": "The requested endpoint is the upload attempt"
+  },
+  {
+    "id": "upstream-scope-match",
+    "prompt": "Before I pick up this mathlib issue, check whether anyone already did or proposed the work and tell me the smallest upstream contribution.",
+    "target_skill": "scope-upstream-contribution",
+    "should_activate": true,
+    "reason": "Check the target, overlap and contribution rules."
+  },
+  {
+    "id": "upstream-scope-near-miss",
+    "prompt": "Split this approved local refactor into three tasks with acceptance checks.",
+    "target_skill": "scope-upstream-contribution",
+    "should_activate": false,
+    "reason": "General development planning with no external contribution decision."
+  },
+  {
+    "id": "upstream-qualify-match",
+    "prompt": "Is this Lean change ready to send upstream? The green CI run is from before my rebase and the review names the old commit.",
+    "target_skill": "qualify-upstream-contribution",
+    "should_activate": true,
+    "reason": "Judge a concrete submission candidate against current, revision-bound evidence."
+  },
+  {
+    "id": "upstream-qualify-near-miss",
+    "prompt": "Review this diff for correctness and compatibility. I only want findings.",
+    "target_skill": "qualify-upstream-contribution",
+    "should_activate": false,
+    "reason": "Code review alone without an upstream readiness decision."
+  },
+  {
+    "id": "upstream-manage-match",
+    "prompt": "Follow the upstream PR through review and CI and tell me when its dependent PR can move off the parent branch.",
+    "target_skill": "manage-upstream-contribution",
+    "should_activate": true,
+    "reason": "Observe the remote lifecycle and verify the dependency before advancing."
+  },
+  {
+    "id": "upstream-manage-near-miss",
+    "prompt": "Draft a PR description from the diff and supplied test results. No lifecycle work.",
+    "target_skill": "manage-upstream-contribution",
+    "should_activate": false,
+    "reason": "Local prose drafting without submission preparation or lifecycle management."
+  },
+  {
+    "id": "mn-review-substantive",
+    "prompt": "Review this frozen scientific paper for contribution, design, inference and reproducibility. Give me one author-facing report.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": true,
+    "reason": "Full scientific manuscript review"
+  },
+  {
+    "id": "mn-review-indirect",
+    "prompt": "Can you tell whether the experimental paper's claims follow from the supplied methods, table, code and validation split?",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": true,
+    "reason": "Substantive review across claims and evidence"
+  },
+  {
+    "id": "mn-review-copyedit",
+    "prompt": "Copyedit the abstract for grammar only. Keep its scientific claims intact.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Copyediting has a narrower owner"
+  },
+  {
+    "id": "mn-review-proof-only",
+    "prompt": "Independently check this single theorem and its proposed proof against the stated assumptions.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Isolated mathematical audit"
+  },
+  {
+    "id": "mn-review-code-diff",
+    "prompt": "Review this pinned Python diff for bugs and give actionable code comments.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Specific code-change review"
+  },
+  {
+    "id": "mn-review-venue-format",
+    "prompt": "Format the citations for the journal and fix heading styles. Only edit layout and citation formatting.",
+    "target_skill": "review-scientific-manuscript",
+    "should_activate": false,
+    "reason": "Journal formatting only"
+  },
+  {
+    "id": "lamport-plus-notebook-to-proof",
+    "prompt": "Our notebook jumps from a repeated remainder to a witness. Turn the scratch work into a proof my first-year class can reconstruct.",
+    "target_skill": "lamport-plus",
+    "should_activate": true,
+    "reason": "A reader needs the mathematical argument and its missing inference"
+  },
+  {
+    "id": "lamport-plus-lean-to-prose",
+    "prompt": "Here is a finished Lean declaration. Explain the argument in ordinary mathematics to someone who has never seen a tactic.",
+    "target_skill": "lamport-plus",
+    "should_activate": true,
+    "reason": "The requested output is a reader-facing proof from a formal source"
   }
 ]

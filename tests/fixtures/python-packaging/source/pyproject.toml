@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rill-receipts"
+version = "0.4.2"
+description = "A disposable package fixture for local evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+rill-summary = "rill_receipts:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rill_receipts = ["entries.json"]

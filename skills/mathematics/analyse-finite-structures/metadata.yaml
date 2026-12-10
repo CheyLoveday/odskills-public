@@ -1,0 +1,15 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: One fresh application with an adverse variant and two description-level routing checks passed.
+  evidence: TESTING.md
+tags:
+  - mathematics
+  - pattern-discovery
+  - incidence
+examples:
+  - "Recover the witness graph and its filled faces, and compare cycles with the weighted violation profile."
+related:
+  - derive-structural-invariants
+  - analyse-density-and-dependence
+  - reframe-mathematical-bottleneck

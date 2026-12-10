@@ -2,6 +2,58 @@
   "schema_version": 1,
   "skills": [
     {
+      "description": "Analyse frequencies, selection effects, density candidates and dependence in mathematical censuses or sampled arithmetic populations. Use to define eligible denominators, compare conditioned counts, test mechanism-based explanations and specify an asymptotic obligation. For an exact count or bound already proposed, use the appropriate proof or evidence audit.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Explain why the pass rate changes after selecting survivors and compare on a common eligible denominator."
+      ],
+      "name": "analyse-density-and-dependence",
+      "path": "skills/mathematics/analyse-density-and-dependence/SKILL.md",
+      "related": [
+        "discover-joint-obstructions",
+        "audit-computational-evidence",
+        "reframe-mathematical-bottleneck"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "density"
+      ]
+    },
+    {
+      "description": "Build graph, hypergraph, geometric, topological or finite-ensemble models from mathematical source data and calculate scoped invariants. Use for witnessed incidence, reachability, cycles, rank, homology or weighted violation profiles. For deriving one asymptotic count or density, use the corresponding counting or density workflow.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Recover the witness graph and its filled faces, and compare cycles with the weighted violation profile."
+      ],
+      "name": "analyse-finite-structures",
+      "path": "skills/mathematics/analyse-finite-structures/SKILL.md",
+      "related": [
+        "derive-structural-invariants",
+        "analyse-density-and-dependence",
+        "reframe-mathematical-bottleneck"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "incidence"
+      ]
+    },
+    {
       "description": "Try to falsify a precise mathematical claim using matched exact examples, boundary cases and authorized bounded searches; distinguish a verified counterexample from a software defect or a bounded negative result. Use to challenge a claim, not merely paraphrase it or certify a proof from passing examples.",
       "domain": "mathematics",
       "evaluation": null,
@@ -86,6 +138,34 @@
       ]
     },
     {
+      "description": "Build wheel and source distribution files from a reviewed Python project with isolated build dependencies and an exact artifact receipt. Use for artifact production or a scoped rebuild comparison. Route installed-use qualification to verify-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex built the wheel from the exact sdist and retained the failed first attempt.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Build a wheel and an sdist from this reviewed commit and report the exact files and backend versions.",
+        "Check whether two isolated builds of this fixed Python package produce the same archive bytes."
+      ],
+      "name": "build-python-distributions",
+      "path": "skills/development/build-python-distributions/SKILL.md",
+      "related": [
+        "define-python-package-contract",
+        "verify-python-distributions",
+        "debug-code-systematically"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "wheels",
+        "source-distributions",
+        "reproducibility"
+      ]
+    },
+    {
       "description": "Create or improve Chey's user-owned reusable skills from real tasks and observed failures, with concise instructions, runnable helpers where useful and explicit behavioral acceptance cases. Use for authoring a skill; use skill-tester for a read-only assessment of an existing skill.",
       "domain": "skill-engineering",
       "evaluation": null,
@@ -127,6 +207,33 @@
         "debugging",
         "diagnosis",
         "regression"
+      ]
+    },
+    {
+      "description": "Establish the packaging contract for a new or existing Python distribution, including metadata, backend, version, installed interfaces and support. Use before scaffolding or migrating packaging. Route an already-defined build to build-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex preserved the package identities and wrote the package contract and wave plan.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Turn this Python CLI repository into a package without changing the installed command or supported Python versions.",
+        "Review the declared version source and owner of packaging metadata before we scaffold the new library."
+      ],
+      "name": "define-python-package-contract",
+      "path": "skills/development/define-python-package-contract/SKILL.md",
+      "related": [
+        "plan-development-work",
+        "functional-core-design",
+        "build-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "project-metadata",
+        "packaging-migration"
       ]
     },
     {
@@ -178,6 +285,32 @@
       ]
     },
     {
+      "description": "Discover exact factorizations, norm and square-class identities, or parameterized relations from arithmetic expressions, recurrences or exact data. Use to generate and prove a candidate identity with its domain and exceptional cases. For a supplied identity whose validity alone is at issue, use mathematical proof or audit guidance.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Find which values in this offset family reduce to square factors and state the exceptional primes."
+      ],
+      "name": "discover-algebraic-identities",
+      "path": "skills/mathematics/discover-algebraic-identities/SKILL.md",
+      "related": [
+        "derive-structural-invariants",
+        "lamport-plus",
+        "attack-mathematical-claim"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "algebraic-identity"
+      ]
+    },
+    {
       "description": "Find source-backed mathematical connections across research projects when the receiving theorem is still unknown. Use for portfolio discovery, shared proof mechanisms, and old consumers newly enabled by another project.",
       "domain": "mathematics",
       "evaluation": {
@@ -203,6 +336,32 @@
         "mathematical-research",
         "cross-project",
         "theorem-transfer"
+      ]
+    },
+    {
+      "description": "Discover higher-order obstructions among conditions on the same mathematical source. Enumerate jointly absent patterns, prove exclusions on a complete domain and retain deletion witnesses for inclusion minimality. Use when marginal or pairwise tests miss a possible contradiction. For auditing a supplied certificate alone, use the corresponding audit skill.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Find the smallest forbidden combinations of flags on the same source and exhibit a witness for each deletion."
+      ],
+      "name": "discover-joint-obstructions",
+      "path": "skills/mathematics/discover-joint-obstructions/SKILL.md",
+      "related": [
+        "derive-structural-invariants",
+        "audit-mathematical-claim",
+        "analyse-density-and-dependence"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "joint-obstruction"
       ]
     },
     {
@@ -234,6 +393,58 @@
         "theorem-discovery",
         "formalization",
         "proof-reuse"
+      ]
+    },
+    {
+      "description": "Discover local motifs, missing words, periods or recurrence candidates in ordered mathematical records and validate them on legal windows or exact transitions. Use for sequences, tracks, modular phase orbits and occupancy masks. For certifying a supplied periodic exclusion, use computational evidence auditing.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Hunt for missing length-four blocks and a short recurrence across these ordered trajectories."
+      ],
+      "name": "discover-motifs-and-recurrences",
+      "path": "skills/mathematics/discover-motifs-and-recurrences/SKILL.md",
+      "related": [
+        "derive-structural-invariants",
+        "audit-computational-evidence",
+        "discover-predictive-states"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "recurrence"
+      ]
+    },
+    {
+      "description": "Find a smaller mathematical state that preserves chosen outputs under future legal operations. Use to propose a quotient, split colliding states with distinguishing action sequences, and prove closure or document a bounded predictive model. For auditing an already specified quotient alone, use structural or proof audit guidance.",
+      "domain": "mathematics",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "One fresh application with an adverse variant and two description-level routing checks passed.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Which fields can I drop without changing the next output after any legal sequence of operations?"
+      ],
+      "name": "discover-predictive-states",
+      "path": "skills/mathematics/discover-predictive-states/SKILL.md",
+      "related": [
+        "derive-structural-invariants",
+        "discover-motifs-and-recurrences",
+        "audit-lean-correspondence"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "mathematics",
+        "pattern-discovery",
+        "predictive-state"
       ]
     },
     {
@@ -312,6 +523,31 @@
         "documentation",
         "links",
         "maintenance"
+      ]
+    },
+    {
+      "description": "Prepare, submit or track an upstream pull request under the contributor's authorization. Use to bind the submission to its qualified diff, interpret current GitHub CI and reviews, follow a merge, or advance dependent contributions. For a PR description alone use plan-development-work. For readiness evidence alone use qualify-upstream-contribution.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "A mathlib replay reconciled GitHub and Bors and withheld landing when destination evidence was missing. Live writes remain open.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Track this upstream PR through CI and review and check when the dependent PR can advance."
+      ],
+      "name": "manage-upstream-contribution",
+      "path": "skills/development/manage-upstream-contribution/SKILL.md",
+      "related": [
+        "qualify-upstream-contribution",
+        "review-code-change"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "upstream-contributions",
+        "pull-requests",
+        "github"
       ]
     },
     {
@@ -416,6 +652,63 @@
       ]
     },
     {
+      "description": "Attempt an authorised Python distribution upload of an exact approved artifact set to a specified registry. Use for disposable staging or an approved release with the configured publisher. Use verify-python-index-release for read-only confirmation.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex staged both approved files in a filesystem simulation, with live publishing still untested.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Upload this exact approved wheel and sdist to the disposable TestPyPI project through its configured workflow.",
+        "Reconcile the state of this partial attempt before retrying the approved files."
+      ],
+      "name": "publish-python-distributions",
+      "path": "skills/development/publish-python-distributions/SKILL.md",
+      "related": [
+        "seal-python-release-candidate",
+        "verify-python-index-release",
+        "prepare-development-handover"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "pypi",
+        "trusted-publishing",
+        "release-staging"
+      ]
+    },
+    {
+      "description": "Assess whether a concrete upstream change is ready for submission or review. Use to reconcile repository-required checks, Lean or other specialist evidence, and independent review against the exact candidate revision. For reviewing a diff alone use review-code-change. For submitting or tracking a pull request use manage-upstream-contribution.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Synthetic and mathlib snapshots distinguished current from stale receipts. Independent execution and native discovery remain open.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Decide whether this Lean patch is ready for upstream review using the build, axiom audit and review receipts."
+      ],
+      "name": "qualify-upstream-contribution",
+      "path": "skills/development/qualify-upstream-contribution/SKILL.md",
+      "related": [
+        "manage-upstream-contribution",
+        "review-code-change",
+        "select-code-tests",
+        "audit-lean-correspondence",
+        "audit-computational-evidence",
+        "profile-lean-kernel"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "upstream-contributions",
+        "verification",
+        "revision-binding"
+      ]
+    },
+    {
       "description": "Compare mathematical representations when a proof stalls on a weak quantitative bound, a singular chart, or an overstrong regularity requirement. Return a source-preserving choice with the net downstream bound and first remaining obligation. Use for a concrete proof bottleneck. Routine algebra, independent proof audit, and invariant discovery without a bound comparison have their own workflows.",
       "domain": "mathematics",
       "evaluation": {
@@ -470,6 +763,34 @@
       ]
     },
     {
+      "description": "Review a scientific manuscript for contribution and interpretation, design and inference, and reproducibility and reporting. Produce one source-anchored author-facing report from three internal passes. Use for a substantive manuscript review with a frozen packet. Use the relevant specialist for an isolated proof, code diff, copyedit, or journal formatting task.",
+      "domain": "manuscript",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Three-pass synthesis, adverse controls and Lean correspondence passed on synthetic inputs. Real confidential and cross-discipline cases remain outside the evaluated scope.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Review this frozen manuscript for scientific contribution, inference and reproducibility, then give one consolidated author response."
+      ],
+      "name": "review-scientific-manuscript",
+      "path": "skills/manuscript/review-scientific-manuscript/SKILL.md",
+      "related": [
+        "audit-mathematical-claim",
+        "attack-mathematical-claim",
+        "audit-computational-evidence",
+        "review-code-change",
+        "write-lean-proofs",
+        "audit-lean-correspondence"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "manuscript",
+        "scientific-review"
+      ]
+    },
+    {
       "description": "Prepare, carry out, or resume one bounded mathematical research attack on an open claim. Fill the project's round template, choose skills and runbooks for the current proof gap, and revise the choice when evidence changes. Use a direct calculation, a specified counterexample check, or a standalone proof audit on its own.",
       "domain": "mathematics",
       "evaluation": {
@@ -497,6 +818,58 @@
         "proof-strategy",
         "research-round",
         "bounded-attack"
+      ]
+    },
+    {
+      "description": "Decide which upstream repository and contribution to pursue. Use before taking on an external issue or pull request to check maintainer policy, find overlapping or already-merged work, and write a bounded contribution contract. For an existing change's readiness use qualify-upstream-contribution. For general development planning use plan-development-work.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Synthetic and mathlib snapshots exercised overlap and venue policy. Native discovery and fresh live search remain open.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Check whether the upstream Lean issue is already covered and scope the smallest contribution I can make."
+      ],
+      "name": "scope-upstream-contribution",
+      "path": "skills/development/scope-upstream-contribution/SKILL.md",
+      "related": [
+        "qualify-upstream-contribution",
+        "plan-development-work"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "upstream-contributions",
+        "contribution-scope",
+        "maintainer-policy"
+      ]
+    },
+    {
+      "description": "Bind already verified Python distributions and their evidence into an immutable release candidate that can be independently checked at handoff. Use for exact-byte custody and reviewer replay. Build, publishing and registry readback have separate entry points.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex verified retained candidate bytes and rejected a missing sdist-install receipt.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Package these already tested wheel and sdist files so a reviewer can verify which bytes are authorised for staging.",
+        "Check whether this offline candidate still matches the approved identity and install receipts."
+      ],
+      "name": "seal-python-release-candidate",
+      "path": "skills/development/seal-python-release-candidate/SKILL.md",
+      "related": [
+        "verify-python-distributions",
+        "prepare-development-handover",
+        "publish-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "release-candidate",
+        "artifact-custody"
       ]
     },
     {
@@ -548,6 +921,60 @@
         "skill-evaluation",
         "static-validation",
         "behavior"
+      ]
+    },
+    {
+      "description": "Qualify existing Python wheel and source distribution files by archive and metadata inspection and separate clean-install checks of the shipped interfaces. Use on exact artifact paths. Registry readback uses verify-python-index-release.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex passed archive checks and separate out-of-tree installs from the exact wheel and sdist.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Verify these exact wheel and sdist files have the right metadata and working installed entry points.",
+        "Our tests pass from source but the installed wheel cannot load a data file. Check the actual distributions."
+      ],
+      "name": "verify-python-distributions",
+      "path": "skills/development/verify-python-distributions/SKILL.md",
+      "related": [
+        "build-python-distributions",
+        "select-code-tests",
+        "debug-code-systematically",
+        "seal-python-release-candidate"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "archive-audit",
+        "installed-package-testing"
+      ]
+    },
+    {
+      "description": "Verify an exact Python registry release by retrieving each expected distribution file and comparing raw bytes to an independently recorded inventory. Use for TestPyPI or PyPI readback and partial-upload diagnosis. Upload requests use publish-python-distributions.",
+      "domain": "development",
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Fresh Codex matched both served files and refused a missing sdist with the listing intact.",
+        "status": "more-tests-needed"
+      },
+      "example_requests": [
+        "Confirm that TestPyPI serves both exact approved files for this version and give me per-file hashes.",
+        "Tell me which files this release actually served after a publish job timed out."
+      ],
+      "name": "verify-python-index-release",
+      "path": "skills/development/verify-python-index-release/SKILL.md",
+      "related": [
+        "seal-python-release-candidate",
+        "publish-python-distributions"
+      ],
+      "requirements": [],
+      "status": "experimental",
+      "tags": [
+        "python-packaging",
+        "registry-readback",
+        "artifact-verification"
       ]
     },
     {

@@ -179,6 +179,17 @@ Invoke `$discover-mathlib` for the standalone copy or
 The [testing record](../skills/mathematics/discover-mathlib/TESTING.md) gives
 a probe and the exact Lean and Mathlib pins used to check it.
 
+## Upstream contribution skills
+
+Choose `scope-upstream-contribution`, `qualify-upstream-contribution` or
+`manage-upstream-contribution` from the
+[repository packages](../README.md#external-upstream-contributions).
+With the [Codex plugin](#install-the-codex-plugin), use a release pin that
+includes these skills. The standalone route copies the complete selected
+folder, including its form or method guide. Start with the
+[replay cases](../tests/upstream-contributions/README.md) when validating
+a newly installed copy.
+
 ## First application
 
 Ask `audit-computational-evidence` to check a claimed exclusion for all
@@ -211,3 +222,12 @@ The local checks on 23 November 2026 used Codex CLI 0.169.1 and Python
   explicitly referenced plugin-cache, and portable handoff packages.
   The installed link checker passed the valid-anchor case and rejected a
   stale anchor from three package paths.
+
+## Scientific manuscript reviewer
+
+Install `skills/manuscript/review-scientific-manuscript` from the
+release pin, or enable the full odskills marketplace plugin. The
+[runbook and master prompt](../skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md)
+and [record examples](../skills/manuscript/review-scientific-manuscript/assets/records.md)
+travel with the package. Use the GitHub release's Open Math OS project
+ZIP for the `.skill/` layout and the one-skill ZIP for URL import.

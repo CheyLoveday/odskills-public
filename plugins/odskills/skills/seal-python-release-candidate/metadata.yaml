@@ -1,0 +1,16 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Fresh Codex verified retained candidate bytes and rejected a missing sdist-install receipt.
+  evidence: TESTING.md
+tags:
+  - python-packaging
+  - release-candidate
+  - artifact-custody
+examples:
+  - Package these already tested wheel and sdist files so a reviewer can verify which bytes are authorised for staging.
+  - Check whether this offline candidate still matches the approved identity and install receipts.
+related:
+  - verify-python-distributions
+  - prepare-development-handover
+  - publish-python-distributions

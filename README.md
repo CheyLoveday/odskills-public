@@ -3,7 +3,7 @@
 [![Zenodo DOI for odskills v0.1.0-alpha.6](https://zenodo.org/badge/DOI/10.5281/zenodo.24752987.svg)](https://doi.org/10.5281/zenodo.24752987)
 
 Open, reusable agent skills for software development, mathematics, Lean and
-skill engineering. Each skill is an experimental, portable `SKILL.md` package.
+scientific manuscript review, and skill engineering. Each skill is an experimental, portable `SKILL.md` package.
 Browse the [catalogue](catalogue/skills.md) or open the
 [released runbooks and templates](#released-runbooks-and-templates).
 The [evaluation labels](CONTRIBUTING.md#evaluation-labels)
@@ -23,6 +23,59 @@ flowchart LR
     S --> P["Generated plugin package"]
     S --> T["Pinned project or handoff"]
 ```
+
+## Mathematical pattern discovery
+
+The [pattern discovery collection](collections/mathematical-pattern-discovery.yaml)
+groups six independent workflows. Choose the one that produces the evidence you need.
+
+| Find or explain | Skill |
+| --- | --- |
+| Factorisations, norms and square classes in exact expressions | [Discover algebraic identities](skills/mathematics/discover-algebraic-identities/SKILL.md) |
+| Local words, missing configurations and recurrence candidates | [Discover motifs and recurrences](skills/mathematics/discover-motifs-and-recurrences/SKILL.md) |
+| Conditions that cannot occur on one source | [Discover joint obstructions](skills/mathematics/discover-joint-obstructions/SKILL.md) |
+| Conditional frequencies, selection effects and dependence | [Analyse density and dependence](skills/mathematics/analyse-density-and-dependence/SKILL.md) |
+| Information needed to predict future legal operations | [Discover predictive states](skills/mathematics/discover-predictive-states/SKILL.md) |
+| Witness graphs, topology and weighted finite ensembles | [Analyse finite structures](skills/mathematics/analyse-finite-structures/SKILL.md) |
+
+## External upstream contributions
+
+Choose the skill for the decision at hand. Start with an existing scoped
+record when it already contains the evidence you need.
+
+| Need | Skill |
+| --- | --- |
+| Find an open target and establish the receiving requirements | [Scope an upstream contribution](skills/development/scope-upstream-contribution/SKILL.md) |
+| Qualify a concrete diff and its verification evidence | [Qualify an upstream contribution](skills/development/qualify-upstream-contribution/SKILL.md) |
+| Prepare an authorised GitHub action or reconcile reviews, checks and landing | [Manage an upstream contribution](skills/development/manage-upstream-contribution/SKILL.md) |
+
+[GitHub contribution collection](collections/github-contributions.yaml) · [Lean contribution collection](collections/lean-github-contributions.yaml) · [Evaluation cases](tests/upstream-contributions/README.md)
+
+## Python packaging and release assurance
+
+Each skill owns a separate packaging decision. The
+[fresh-chat check](docs/python-packaging-activation.md) and
+[earlier packaging pilot](docs/python-packaging-codex-pilot.md) show where the
+workflows were exercised.
+
+| Outcome | Skill |
+| --- | --- |
+| Define the installed interface, metadata and version source | [define-python-package-contract](skills/development/define-python-package-contract/SKILL.md) |
+| Build a wheel and sdist and record the exact outputs | [build-python-distributions](skills/development/build-python-distributions/SKILL.md) |
+| Verify archives and test the installed interfaces in clean environments | [verify-python-distributions](skills/development/verify-python-distributions/SKILL.md) |
+| Bind verified bytes and evidence to a reusable candidate | [seal-python-release-candidate](skills/development/seal-python-release-candidate/SKILL.md) |
+| Attempt an authorised upload of the approved files | [publish-python-distributions](skills/development/publish-python-distributions/SKILL.md) |
+| Confirm the files served by an index against the expected bytes | [verify-python-index-release](skills/development/verify-python-index-release/SKILL.md) |
+
+## Scientific manuscript review
+
+[Review a scientific manuscript](skills/manuscript/review-scientific-manuscript/SKILL.md)
+uses three internal passes for contribution, inference and reproducibility.
+The [runbook and master prompt](skills/manuscript/review-scientific-manuscript/runbooks/scientific-manuscript-review.md)
+produce one source-anchored author report and keep verification evidence
+separate. The [record examples](skills/manuscript/review-scientific-manuscript/assets/records.md)
+and [synthetic test scope](skills/manuscript/review-scientific-manuscript/TESTING.md)
+ship with the skill.
 
 ## Released runbooks and templates
 
