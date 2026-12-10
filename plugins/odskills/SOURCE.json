@@ -65,12 +65,20 @@
       "source": "skills/mathematics/audit-computational-evidence/LICENSE"
     },
     "skills/audit-computational-evidence/SKILL.md": {
-      "sha256": "4591263896b12aeb4a97a02b63189099c7514bd8353d2cac505a0f309b02512b",
+      "sha256": "1d32013cbb91620b4aa55eefb8d5c8239b4ea6ff5586a93cd226b9e6dfdeebde",
       "source": "skills/mathematics/audit-computational-evidence/SKILL.md"
     },
+    "skills/audit-computational-evidence/TESTING.md": {
+      "sha256": "7022056a24ac4a37e2a8572eae8bcde58d66afa5486b8dbbc701aac50c320730",
+      "source": "skills/mathematics/audit-computational-evidence/TESTING.md"
+    },
     "skills/audit-computational-evidence/metadata.yaml": {
-      "sha256": "55cf57866702901aaa6a7c4dadfd24ee0ab99caab88fdfae8fc97668061499b9",
+      "sha256": "c52ed9b5244db19044e16fc74ad691a8b629303ec46a3fcfe8b4fd3a784899d1",
       "source": "skills/mathematics/audit-computational-evidence/metadata.yaml"
+    },
+    "skills/audit-computational-evidence/references/executed-python-source.md": {
+      "sha256": "889636364de87d68c348f6e633fd7e2198a447da4e08d61eab8346a69a396855",
+      "source": "skills/mathematics/audit-computational-evidence/references/executed-python-source.md"
     },
     "skills/audit-computational-evidence/references/predicate-and-coverage.md": {
       "sha256": "b57d9e6a9aaa35042b9006568de2b1cfd9d78a81816dd76eba4466e5b7bf4f35",
@@ -149,12 +157,20 @@
       "source": "skills/development/debug-code-systematically/LICENSE"
     },
     "skills/debug-code-systematically/SKILL.md": {
-      "sha256": "5e964510559dd996ecc75d34f1bdd8b502805ab36995abfa440964f0606d07ea",
+      "sha256": "da0be9171fc1ef9842cb6b49d41e38efdebab000992905ef4cd7f92f025e932d",
       "source": "skills/development/debug-code-systematically/SKILL.md"
     },
+    "skills/debug-code-systematically/TESTING.md": {
+      "sha256": "07e376107b4fce77bed9a887e4f1fe678b651f49a33aec705915219d3376d9f6",
+      "source": "skills/development/debug-code-systematically/TESTING.md"
+    },
     "skills/debug-code-systematically/metadata.yaml": {
-      "sha256": "e89f8b6bbc6447d0308424b1390e0ea7c2adba10d554eec3a3d25dae526c481e",
+      "sha256": "3253f87493c78373e5807f7069c15323a24381237b2e9f695fb38d2cfc831ae5",
       "source": "skills/development/debug-code-systematically/metadata.yaml"
+    },
+    "skills/debug-code-systematically/references/lean-elaboration.md": {
+      "sha256": "72b7208714b99c12b65fa8e51b3a98a702acd2726d9c584cdc909dd1bc878948",
+      "source": "skills/development/debug-code-systematically/references/lean-elaboration.md"
     },
     "skills/define-python-package-contract/SKILL.md": {
       "sha256": "f73d3a4e901acba115e984d09d686170911e8d04b738a19e391677f3c66d0d6b",
@@ -525,8 +541,12 @@
       "source": "skills/development/plan-development-work/LICENSE"
     },
     "skills/plan-development-work/SKILL.md": {
-      "sha256": "76b467c93f12f458ea5bbc39bec4a0e26ddcd0001f36feb2ced448c087baed95",
+      "sha256": "1259e6d1a9eaa12aa2d9617d14634a4cc7d3c0520c921914238778acf8bcf86b",
       "source": "skills/development/plan-development-work/SKILL.md"
+    },
+    "skills/plan-development-work/TESTING.md": {
+      "sha256": "c51f192b295fa28f59ee8040dc62b55815e7fab9377a98ea3fd115f7e38525f9",
+      "source": "skills/development/plan-development-work/TESTING.md"
     },
     "skills/plan-development-work/assets/pr.md": {
       "sha256": "616a0004314a8bfacdbf4d6701a2dcadeeb63e5346df5216ce9dfe4b16900905",
@@ -545,8 +565,12 @@
       "source": "skills/development/plan-development-work/assets/waves.md"
     },
     "skills/plan-development-work/metadata.yaml": {
-      "sha256": "d93cc074fe9daa47a321413620996fb965b5b167421ad88ae4e69a52e40c1d41",
+      "sha256": "fd37f9391f26bf9bb4d988777fd55855466d5860985298b4cbd524e22059e71c",
       "source": "skills/development/plan-development-work/metadata.yaml"
+    },
+    "skills/plan-development-work/references/lean-project-builds.md": {
+      "sha256": "d0b2aae7585510cce9bc7486df2a5284b71726c7bedb05e10e8b055e82d0fdc5",
+      "source": "skills/development/plan-development-work/references/lean-project-builds.md"
     },
     "skills/prepare-development-handover/LICENSE": {
       "sha256": "59b025f219550d615aafc1163a3fdc8e44c4a8ca1cb35c22118d96a4d8d15cfd",
@@ -881,11 +905,11 @@
       "source": "skills/mathematics/write-lean-proofs/LICENSE"
     },
     "skills/write-lean-proofs/SKILL.md": {
-      "sha256": "5901fe1ba621558071047b4f13c3945d815a8002864d3e7d96a19d79efbb2ecb",
+      "sha256": "428f371cb867459d24ab8055c950061e2ad3744740e728ab89be5be96f44ded8",
       "source": "skills/mathematics/write-lean-proofs/SKILL.md"
     },
     "skills/write-lean-proofs/TESTING.md": {
-      "sha256": "3102c7a5991a8c0f38b49665db6a2d7e062e4acc587239fcf82712041c13da0f",
+      "sha256": "3d2182b901140b8faae2d16d0ec9268277c3ce788cd2b229a653d8650d4bf289",
       "source": "skills/mathematics/write-lean-proofs/TESTING.md"
     },
     "skills/write-lean-proofs/examples/Decoders.lean": {
@@ -900,6 +924,10 @@
       "sha256": "1f687bbf4735432647b6669bb8252361fe19283d79166d3adb50b730c75ac729",
       "source": "skills/mathematics/write-lean-proofs/metadata.yaml"
     },
+    "skills/write-lean-proofs/references/hosted-check-handoff.md": {
+      "sha256": "c5f02f9da24e5934fc6815049505c4f7c85db7b05fbe3091851f782697f148bf",
+      "source": "skills/mathematics/write-lean-proofs/references/hosted-check-handoff.md"
+    },
     "skills/write-lean-proofs/references/lamport-proof-style.md": {
       "sha256": "08bcab1bf662cc4a87545947b054def2caa4c04c6aa6d8029c39cf0eef7d69a2",
       "source": "skills/mathematics/write-lean-proofs/references/lamport-proof-style.md"
@@ -912,7 +940,7 @@
   "canonical_package_count": 39,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "c2ff37627ae1bbaa53bfc3d3e3f3498d649958e0beb0e5f364031b48f931ed62",
+  "input_sha256": "18864ad0ce091d4f4c564cdbfbd813bfdeef828120c2c765108b75886cbc76b8",
   "schema_version": 1,
-  "version": "0.1.0-experimental.hc2ff37627ae1"
+  "version": "0.1.0-experimental.h18864ad0ce09"
 }

@@ -52,3 +52,22 @@ proof body, and the elaborated signatures of `join`, `equalWeight` and
 The previous `equalWeight` and `edgeWeight` also listed `Quot.sound`.
 The packaged refactor has SHA-256
 `bb0659de10fda5781c24df7e7e9da651166303b9641184dcadcec042c0008085`.
+
+## 10 December 2026 hosted handoff
+
+A fresh read-only Codex turn used the optional hosted handoff on a synthetic
+incident. It bound the typed use and axiom policy, left missing profile and
+authority fields open, reconciled the quiet run by ID and permitted the one
+explicitly authorised terminal retry variant in its plan. The existing
+guidance response made the same substantive decisions. Neither trial ran
+Lean or exercised a provider.
+
+## Hosted Lean verification follow-up
+
+The synthetic request was exercised through odProof with Lean 4.35.0.
+The exact protected candidate passed its six checkers, axiom control and
+interface comparison. The focused build produced separate typed and axiom
+readbacks for the selected consumer, with a missing-input control keeping
+the dependent check blocked. The source fixture is under
+`tests/fixtures/lean-engineering`. The prior retry-decision replay remains
+separate from the actual compilation and comparison outcomes.

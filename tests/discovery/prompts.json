@@ -1097,5 +1097,40 @@
     "target_skill": "scope-upstream-contribution",
     "should_activate": false,
     "reason": "The current intake already supplies the requirements. The remaining request is test selection."
+  },
+  {
+    "id": "debug-code-lean-exact-receiver",
+    "prompt": "This Lean declaration's proof fails after inference chose a different local dictionary. Find the smallest probe and preserve the receiving signature.",
+    "target_skill": "debug-code-systematically",
+    "should_activate": true,
+    "reason": "The failure cause and elaborated receiver comparison need diagnosis."
+  },
+  {
+    "id": "debug-code-lean-missing-argument",
+    "prompt": "We have no proof of the index equality and need a theorem that supplies it. Help construct the mathematical bridge.",
+    "target_skill": "debug-code-systematically",
+    "should_activate": false,
+    "reason": "A missing premise is proof construction, not diagnosis of a known statement."
+  },
+  {
+    "id": "plan-work-lean-focused-closure",
+    "prompt": "Plan a focused Lean project build after a supplier edit. Identify which imports, auxiliary data and cached results still apply.",
+    "target_skill": "plan-development-work",
+    "should_activate": true,
+    "reason": "The requested artifact is a dependency-complete build and reuse plan."
+  },
+  {
+    "id": "write-lean-hosted-handoff",
+    "prompt": "I have the exact Lean statement and an existing draft proof. Prepare the files and typed target for the authorised hosted verifier.",
+    "target_skill": "write-lean-proofs",
+    "should_activate": true,
+    "reason": "A real Lean proof workflow needs a revision-bound verification handoff."
+  },
+  {
+    "id": "audit-computation-source-identity",
+    "prompt": "The replay reports today's source checksum and an old result. Can we establish which Python implementation actually ran?",
+    "target_skill": "audit-computational-evidence",
+    "should_activate": true,
+    "reason": "The validity of a computational report depends on executed-source evidence."
   }
 ]

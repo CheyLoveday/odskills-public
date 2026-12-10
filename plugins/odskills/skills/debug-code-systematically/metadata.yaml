@@ -1,4 +1,8 @@
 status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Hosted Lean accepted the exact dictionary and rejected the alternate stored type in a synthetic fixture. The read-only diagnosis replay remains separately scoped.
+  evidence: TESTING.md
 tags:
   - debugging
   - diagnosis

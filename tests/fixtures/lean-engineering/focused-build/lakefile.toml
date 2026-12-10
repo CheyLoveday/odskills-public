@@ -1,0 +1,5 @@
+name = "focused_build"
+
+[[lean_lib]]
+name = "Pilot"
+roots = ["Pilot"]

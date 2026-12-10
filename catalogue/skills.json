@@ -77,7 +77,11 @@
     {
       "description": "Audit whether an exact computation or finite certificate supports its stated mathematical claim, checking specification, coverage, independent controls, replay and provenance. Use for mathematical evidence review, not generic test selection, performance tuning or treating a successful run as proof of a broader theorem.",
       "domain": "mathematics",
-      "evaluation": null,
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "An offline Python control reproduced stale bytecode and verified fresh-source rejection, with a matched audit decision exercise.",
+        "status": "more-tests-needed"
+      },
       "example_requests": [
         "Does this finite sieve and certificate support the claimed exclusion?"
       ],
@@ -190,7 +194,11 @@
     {
       "description": "Diagnose unclear, recurring or cross-component software failures through reproductions and discriminating checks, then verify a bounded repair. Use when a cause is uncertain or an attempted repair failed; not for every understood typo, expected negative test, performance study or mathematical proof gap.",
       "domain": "development",
-      "evaluation": null,
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Hosted Lean accepted the exact dictionary and rejected the alternate stored type in a synthetic fixture. The read-only diagnosis replay remains separately scoped.",
+        "status": "more-tests-needed"
+      },
       "example_requests": [
         "This CLI disagrees with its passing unit tests; investigate where the result changes.",
         "The first repair did not fix the intermittent failure. Distinguish likely causes before changing more code.",
@@ -553,7 +561,11 @@
     {
       "description": "Turn a development objective into scoped tasks, dependency-ordered waves, acceptance checks and requested PR or review briefs. Use for actionable development planning or evidence-backed closeout writing; not for implementing the change, reviewing an actual diff or preparing a current-state handover alone.",
       "domain": "development",
-      "evaluation": null,
+      "evaluation": {
+        "evidence": "TESTING.md",
+        "note": "Hosted Lean verified a focused closure and isolated a missing-input failure. Repeated Lake rows rebuilt their closures under the exercised runner.",
+        "status": "more-tests-needed"
+      },
       "example_requests": [
         "Turn this export change into small tasks and dependency-ordered waves with meaningful acceptance checks.",
         "Draft a concise PR description and a review brief from this actual diff and verification evidence.",

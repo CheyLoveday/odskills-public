@@ -12,6 +12,9 @@ review contract. A small change may need one task and a short PR; do not expand
 it into a programme. Select `review-code-change` directly for an actual review,
 or `prepare-development-handover` for resuming work from its current state.
 
+For Lean project changes that need a focused build, dependency analysis,
+or artifact reuse, use the [Lean project build guide](references/lean-project-builds.md).
+
 ## Inputs
 
 For external contributions, use the receiving project's staged contribution

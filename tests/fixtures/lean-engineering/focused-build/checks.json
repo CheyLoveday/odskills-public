@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "id": "base",
+      "requires": [],
+      "module": "Pilot.Base"
+    },
+    {
+      "id": "proof",
+      "requires": [
+        "base"
+      ],
+      "module": "Pilot.Proof"
+    },
+    {
+      "id": "consumer",
+      "requires": [
+        "proof"
+      ],
+      "module": "Pilot.Consumer"
+    },
+    {
+      "id": "typed-consumer",
+      "requires": [
+        "consumer"
+      ],
+      "scratch": "scratch/Consumer.lean",
+      "sha256": "1aa6712a631f083d8c0f447152956a67b0e65955f73dd72e206ab7f5cdbbe679",
+      "axioms": {
+        "Pilot.consumer_value": []
+      },
+      "type_witnesses": {
+        "Pilot.consumer_value": "Witness.consumer"
+      }
+    },
+    {
+      "id": "independent",
+      "requires": [],
+      "module": "Pilot.Independent"
+    },
+    {
+      "id": "typed-independent",
+      "requires": [
+        "independent"
+      ],
+      "scratch": "scratch/Independent.lean",
+      "sha256": "b6d521552b3951a72bdf79ffe3613463323a827f073632a80e96fc5a8bc2163e",
+      "axioms": {
+        "Pilot.independent_value": []
+      },
+      "type_witnesses": {
+        "Pilot.independent_value": "Witness.independent"
+      }
+    },
+    {
+      "id": "consumer-again",
+      "requires": [
+        "consumer"
+      ],
+      "module": "Pilot.Consumer"
+    }
+  ]
+}

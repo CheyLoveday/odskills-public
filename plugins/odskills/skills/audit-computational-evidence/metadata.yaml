@@ -1,4 +1,8 @@
 status: experimental
+evaluation:
+  status: more-tests-needed
+  note: An offline Python control reproduced stale bytecode and verified fresh-source rejection, with a matched audit decision exercise.
+  evidence: TESTING.md
 tags:
   - mathematics
   - audit

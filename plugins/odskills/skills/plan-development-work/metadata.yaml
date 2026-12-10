@@ -1,4 +1,8 @@
 status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Hosted Lean verified a focused closure and isolated a missing-input failure. Repeated Lake rows rebuilt their closures under the exercised runner.
+  evidence: TESTING.md
 tags:
   - development-planning
   - tasks

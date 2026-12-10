@@ -25,7 +25,11 @@ Read the literal target, mathematical source, selected modules and imports, pinn
 3. For a dynamical system, prove the step and transport it over arbitrary iterations, for example by induction or a library iteration lemma. Inspect the elaborated goal of any `decide` or `rfl` proof. A check at selected inputs leaves the general statement open, while definitional equality can establish a claim with arbitrary parameters.
 4. Rewrite through **proved enclosing map/structure equalities** before projecting deeply nested function values. Avoid unnecessary unfolding of large definitions under casts, `DFunLike.coe`, quotient representatives and recursors. Read [proof-form choices](references/proof-form-choices.md) when choosing a costly equivalence representation.
 5. No `sorry`, `admit`, new axioms, unsafe shortcuts, input-keyed answers or silent target edits. Separate a pure algebraic criterion from its application to actual source-derived classes, local traces or determinant bases.
-6. Run exact compilation, statement/axiom inspection and the required independent checker/export gates when tools permit. If Lean is unavailable, mark the complete candidate `UNCOMPILED` and record executable commands; never describe it as kernel-proved.
+6. Run exact compilation, statement/axiom inspection and the required independent checker/export gates when tools permit.
+   If a persistent elaboration or interface failure needs causal diagnosis, use `debug-code-systematically`.
+   For a selected hosted check, prepare the optional
+   [hosted Lean handoff](references/hosted-check-handoff.md) under the receiving project's policy.
+   If Lean is unavailable, mark the complete candidate `UNCOMPILED` and record executable commands; never describe it as kernel-proved.
 
 ## Outputs
 

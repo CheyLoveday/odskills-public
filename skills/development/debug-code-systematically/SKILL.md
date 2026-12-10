@@ -10,6 +10,9 @@ description: Diagnose unclear, recurring or cross-component software failures th
 Use when an observed failure needs investigation rather than an already
 understood local correction. Session-wide failure capture can exist independently
 of this skill; starting an investigation does not require a new logging system.
+For a persistent Lean declaration, term or protected interface failure,
+use the [Lean diagnosis guide](references/lean-elaboration.md) when the
+mathematical target and receiving use are known.
 An observed mismatch may come from code, a test, a fixture, an environment or an
 ambiguous contract. Do not decide the faulty layer from the error category alone.
 

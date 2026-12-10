@@ -1,0 +1,5 @@
+name = "exact_interface"
+
+[[lean_lib]]
+name = "ExactInterface"
+roots = ["ExactInterface"]

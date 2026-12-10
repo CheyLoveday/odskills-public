@@ -35,6 +35,8 @@ project's directories, lifecycle gates or acceptance authority.
    Match source/input/checker identities, versions, commands, outputs, return
    codes and logs. A supplied historical receipt is not a fresh execution.
    Missing or incompatible evidence remains unverified for the dependent claim.
+   For Python replay receipts that claim exact source identity, use
+   [executed-source checks](references/executed-python-source.md).
 4. When permitted, replay the selected public entrypoint on controlled disposable
    inputs. Challenge the checker with known valid and invalid results, boundary
    examples and a deliberately wrong implementation/certificate. Use independent
