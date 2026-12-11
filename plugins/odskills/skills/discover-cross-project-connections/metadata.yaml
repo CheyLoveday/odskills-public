@@ -1,7 +1,7 @@
 status: experimental
 evaluation:
   status: more-tests-needed
-  note: Paired selection and application passed on one supplied portfolio. Test added value on independent portfolios that require source discovery.
+  note: The supplied portfolio and a two-round historical replay passed. Both versions solved the reopening case. Added value in independent source discovery remains open.
   evidence: TESTING.md
 tags:
   - mathematical-research

@@ -14,6 +14,13 @@ result with a proved application can be operationally useful even if the
 owner has already recorded it. In that case link the prior use and state
 the scope still open.
 
+For a parked route, leave the first two lines in the returned handoff
+even if no supplier is in sight. Fill in the third when evidence arrives.
+
+- **Parked at** {proof line and source revision}, because {missing or refuted premise}.
+- **Resume if** {sufficient result} holds for {original objects, hypotheses and required bound}.
+- **After checking** {new source and revision}, {inference now justified and scope, or precise shortfall}. Revisit the remaining cases if {condition}.
+
 ## Compare two fresh runs
 
 1. Save one portfolio snapshot, the same prompt and allowed source scope.

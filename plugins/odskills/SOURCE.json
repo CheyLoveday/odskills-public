@@ -261,11 +261,11 @@
       "source": "skills/mathematics/discover-cross-project-connections/LICENSE"
     },
     "skills/discover-cross-project-connections/SKILL.md": {
-      "sha256": "f98872e3f2fc72beb1499e549e28e0ac4a6a49f6ed7cc836f171d199bff43f38",
+      "sha256": "aaeb26d49689c2a28cdc278faadac0481c10e679b70dbecc2c350dbfdfd2e2ec",
       "source": "skills/mathematics/discover-cross-project-connections/SKILL.md"
     },
     "skills/discover-cross-project-connections/TESTING.md": {
-      "sha256": "59633f8f2b3d55813a3b29e672fb0c02548953bb5713325951596cdff6eb63be",
+      "sha256": "928e7666dd66bbce9316979d2a86eb0982dd5bf691cf719c211d60e89017d840",
       "source": "skills/mathematics/discover-cross-project-connections/TESTING.md"
     },
     "skills/discover-cross-project-connections/agents/openai.yaml": {
@@ -277,11 +277,11 @@
       "source": "skills/mathematics/discover-cross-project-connections/examples/partition-and-fibres.md"
     },
     "skills/discover-cross-project-connections/metadata.yaml": {
-      "sha256": "3f6976a026626b013ac5af8640960ab5d6cebbb32924c656ad9cbc17d7c48b90",
+      "sha256": "a77a8d5bea5dc78b2db6b6962c08f018b224dcf10dc7e834394b837ec20c621c",
       "source": "skills/mathematics/discover-cross-project-connections/metadata.yaml"
     },
     "skills/discover-cross-project-connections/references/handoff-and-comparison.md": {
-      "sha256": "c3e7c336d76e1a1f47f84b828bd187383971baff5f54ef8274e06dbf37cfbf87",
+      "sha256": "6d9f388419061d24f12de350fd770abc8b276edd9eeed60a06311c3a92575013",
       "source": "skills/mathematics/discover-cross-project-connections/references/handoff-and-comparison.md"
     },
     "skills/discover-joint-obstructions/LICENSE": {
@@ -940,7 +940,7 @@
   "canonical_package_count": 39,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "18864ad0ce091d4f4c564cdbfbd813bfdeef828120c2c765108b75886cbc76b8",
+  "input_sha256": "8e8110d9967fcfa4dd4d7b7cae7db7cf6eb9517c9b42db28e27da7e54b29bf1a",
   "schema_version": 1,
-  "version": "0.1.0-experimental.h18864ad0ce09"
+  "version": "0.1.0-experimental.h8e8110d9967f"
 }

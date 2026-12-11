@@ -707,6 +707,13 @@
     "reason": "Explicit standalone request for portfolio reactivation"
   },
   {
+    "id": "cross-project-park-route",
+    "prompt": "Use $discover-cross-project-connections to record what another project's result would have to prove before we can reopen these stalled routes.",
+    "target_skill": "discover-cross-project-connections",
+    "should_activate": true,
+    "reason": "Explicit portfolio handoff while the supplier is still unknown"
+  },
+  {
     "id": "cross-project-unselected-1",
     "prompt": "Survey these independent research projects and find a source-backed receiving application.",
     "target_skill": "discover-cross-project-connections",

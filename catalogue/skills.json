@@ -319,11 +319,11 @@
       ]
     },
     {
-      "description": "Find source-backed mathematical connections across research projects when the receiving theorem is still unknown. Use for portfolio discovery, shared proof mechanisms, and old consumers newly enabled by another project.",
+      "description": "Find source-backed mathematical connections across research projects when the receiving theorem or bridge is still unknown. Use for portfolio discovery, shared proof mechanisms, and recording what would reopen a blocked route so new results can be tested against it.",
       "domain": "mathematics",
       "evaluation": {
         "evidence": "TESTING.md",
-        "note": "Paired selection and application passed on one supplied portfolio. Test added value on independent portfolios that require source discovery.",
+        "note": "The supplied portfolio and a two-round historical replay passed. Both versions solved the reopening case. Added value in independent source discovery remains open.",
         "status": "more-tests-needed"
       },
       "example_requests": [

@@ -33,8 +33,27 @@ the other. More details are in the
 For assessment, use the observed outcomes above and compare file reads.
 The replay prompt is a compact version of the synthetic case.
 
+## Blocked route replay on 11 December 2026
+
+Two fresh sessions received the Gotsman–Linial reduction from hypercube
+degrees to Boolean-function sensitivity. One used the previous instructions
+and one used the revised handoff. Before seeing either supplier record,
+both recorded that a uniform positive-power lower bound on the induced
+maximum degree of every strict majority of the cube would reopen the
+proof. The revised handoff labelled the blocked inference
+and its reopening condition explicitly.
+
+Both applied Huang's bound on every set of exactly half plus one vertices
+to the larger side of an unbalanced split, deriving `deg(f) ≤ s(f)²`.
+Both explained why the earlier logarithmic lower bound and one example per
+dimension with a square-root upper bound leave the polynomial step open.
+They also checked the two parity classes at exactly half. Mathematical
+correctness tied on this historical case with supplied statements.
+[Gotsman and Linial](https://www.cs.huji.ac.il/~nati/PAPERS/gotsman_equivalence.pdf) ·
+[Chung and colleagues](https://doi.org/10.1016/0097-3165(88)90034-9) ·
+[Huang, Theorems 1.1, 1.3 and 1.4](https://arxiv.org/pdf/1907.00847v2)
+
 ## Open test
 
 Compare incremental value on independent portfolios where the agent has to
-locate the source records. The observed pair used supplied records and both
-runs solved the case.
+locate the source records. Both paired trials used supplied records.

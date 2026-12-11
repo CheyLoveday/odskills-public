@@ -1,6 +1,6 @@
 ---
 name: discover-cross-project-connections
-description: Find source-backed mathematical connections across research projects when the receiving theorem is still unknown. Use for portfolio discovery, shared proof mechanisms, and old consumers newly enabled by another project.
+description: Find source-backed mathematical connections across research projects when the receiving theorem or bridge is still unknown. Use for portfolio discovery, shared proof mechanisms, and recording what would reopen a blocked route so new results can be tested against it.
 ---
 
 # Discover cross-project connections
@@ -31,6 +31,11 @@ the sources the user allows you to inspect.
    result could advance, including previously blocked ones. Ask what could
    satisfy an open guard. Compare mechanisms across different carriers.
    Check existing owner work before claiming a new connection.
+   When a route stalls, save the first failed inference and a condition for
+   resuming it. State a sufficient result on the objects that inference
+   uses, including any required direction, uniformity or strict margin.
+   If a counterexample rules out the step, say which hypothesis or
+   construction would have to change for a different route to work.
 4. **Check the receiving consequence.** Name an exact receiver for each
    strong lead. Prove an applicable substitution or isolate the first
    unproved premise. Check simultaneous source, revision and guard
@@ -38,6 +43,10 @@ the sources the user allows you to inspect.
    where the receiver needs only separate existences. For a quantitative
    claim, account for fibre costs, strict net margin and coverage. Try one
    tempting wrong match such as a stale projection or a reversed implication.
+   On a revisit, substitute the new result at the saved inference. State
+   what now follows and for which objects. If the result falls short,
+   retain the missing condition for the next revisit. If it works only on
+   a subfamily, keep that conclusion and identify the cases still blocked.
 5. **Return a bounded handoff.** Rank the supported connections by what
    they change for the receiver and how checkable the next obligation is.
    Distinguish a proved application, conditional bridge, method transfer,
