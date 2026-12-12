@@ -1,6 +1,7 @@
 # Consuming audit evidence
 
-Load when several specialists, sources or revisions support one audit.
+Load for a governed review request, a selected research packet or an audit
+that combines several specialists, sources or revisions.
 
 Bind each input to its target, source snapshot, domain, assumptions, witness or
 map, evidence type, declared scope and actual outcome. Prefer the project's
@@ -18,6 +19,20 @@ Check before combining:
 5. Was the review independent of the central work and of peer verdicts? A
    coordinator reading others' reports performs synthesis, not another independent
    review. Use a non-independent label when the authorship condition is unmet.
+
+When reviewing a selected inference, reconcile the source pin, claim revision,
+return and route or counterexample with the actual request. Reconstruct which
+premises are jointly required. For a premise-free route, explain why its
+evidence alone covers the claim. Where a join requires a shared witness, check
+that exact witness on the original objects. A counterexample with no route
+needs the full antecedent and a falsified conclusion. Record changed bytes as
+a new review selection and bind the verdict to the exact reviewed request.
+
+When receiving a packet, inspect the checkpoint, effective admission or proof
+selection, and the exact claim dispositions. Replay the selected bytes when
+authorized. A successful replay verifies the artifact under that selection.
+Explain what the reviewed inferences still establish when an admission is
+absent or a route has been refuted.
 
 After a source or target revision, reassess dependent conclusions. Preserve the
 old result and identities; do not silently relabel it as a check of the revision.

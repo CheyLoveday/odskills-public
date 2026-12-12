@@ -11,6 +11,7 @@ Use the project's form when available. Otherwise fill the brief below. Append a 
 | One question | The sufficient step or discriminating test, and why its answer matters now |
 | Method and inputs | Direct step or selected skill/runbook and location, what was read, input artifact and expected output |
 | Checks and limits | Positive and adverse controls, permitted effects, effort or domain bound and stopping rule |
+| Runner and review | Before reservation, the required operation in the receiving environment. For review, the exact return and selected premises, witnesses and scope |
 | Possible outcomes | What a positive result, falsifier, inconclusive result or resource stop would change |
 
 ## Decision after new evidence
@@ -21,4 +22,4 @@ Use the project's form when available. Otherwise fill the brief below. Append a 
 
 ## Readout
 
-Give the exact consequence and its supporting derivation or artifact. Identify actual checks and coverage, unresolved cases, and the first next obligation if one remains. Record any proposed or completed owner update with its location.
+Give the exact consequence and its supporting derivation or artifact. For a packet record the checkpoint and admission selection used for replay. Identify actual checks and coverage, unresolved cases, and the first next obligation if one remains. Record any proposed or completed owner update with its location.

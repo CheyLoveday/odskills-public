@@ -105,7 +105,7 @@
       "source": "skills/mathematics/audit-mathematical-claim/LICENSE"
     },
     "skills/audit-mathematical-claim/SKILL.md": {
-      "sha256": "712d3e983519d9b97e5bcf84b11f4fd32299069a91fcc0ef8447a0015846788c",
+      "sha256": "1b9a84a94dc9281cb36537d1600addc93a5e76e348f8cd133ddf43f043e2a893",
       "source": "skills/mathematics/audit-mathematical-claim/SKILL.md"
     },
     "skills/audit-mathematical-claim/metadata.yaml": {
@@ -113,7 +113,7 @@
       "source": "skills/mathematics/audit-mathematical-claim/metadata.yaml"
     },
     "skills/audit-mathematical-claim/references/handoffs.md": {
-      "sha256": "622be95fa6519100c7b64f442bd81eb35db7154e33efd842b742474b045def32",
+      "sha256": "38855014572626d64f8a96c7bbcdb429be6b86a52dfca6f5c269f5501be91bdb",
       "source": "skills/mathematics/audit-mathematical-claim/references/handoffs.md"
     },
     "skills/audit-mathematical-claim/references/inference-boundaries.md": {
@@ -769,7 +769,7 @@
       "source": "skills/mathematics/run-bounded-math-round/LICENSE"
     },
     "skills/run-bounded-math-round/SKILL.md": {
-      "sha256": "e6ef9c6a417f4d65e76aecaa2885846da3a89a51d0b888743b5f6048c1956d43",
+      "sha256": "a324b85b3ebc10029876de8fbc493135061d15ea6566500e26c5fde6b7a6b6a2",
       "source": "skills/mathematics/run-bounded-math-round/SKILL.md"
     },
     "skills/run-bounded-math-round/TESTING.md": {
@@ -777,7 +777,7 @@
       "source": "skills/mathematics/run-bounded-math-round/TESTING.md"
     },
     "skills/run-bounded-math-round/assets/round-brief.md": {
-      "sha256": "81fb587cdaac52f5b64ae292bdc2bb163ed9cd9a8befbf93e59e0cab498d5874",
+      "sha256": "da47ef562d59fc9b96b8ec07785b52c7bb558b82d43155f0eab30170bfe07477",
       "source": "skills/mathematics/run-bounded-math-round/assets/round-brief.md"
     },
     "skills/run-bounded-math-round/metadata.yaml": {
@@ -940,7 +940,7 @@
   "canonical_package_count": 39,
   "generation_command": "python tools/build_plugin.py --output plugins/odskills",
   "generator_sha256": "e0626109a5959cc3bb1ea3cc8841e27163aec418df931ce59cfbb29a3114e443",
-  "input_sha256": "8e8110d9967fcfa4dd4d7b7cae7db7cf6eb9517c9b42db28e27da7e54b29bf1a",
+  "input_sha256": "17c6d37b427f5b98a3e5c906bdc1b844208819972c652d18e0de12c57a5bddee",
   "schema_version": 1,
-  "version": "0.1.0-experimental.h8e8110d9967f"
+  "version": "0.1.0-experimental.h17c6d37b427f"
 }
